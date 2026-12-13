@@ -1,0 +1,2496 @@
+Archer Queen Evolution
+1
+Archer Queen Evolution
+63
+Рейтинг
+3%
+Использ.
++2.5 %
+55%
+Победа
++55.4 %
+56%
+CWR
+Bandit
+2
+Bandit
+58
+Рейтинг
+11%
+Использ.
++0.6 %
+53%
+Победа
++0.2 %
+53%
+CWR
+Cannon Cart
+3
+Cannon Cart
+57
+Рейтинг
+4%
+Использ.
+-0.5 %
+53%
+Победа
+-0.1 %
+53%
+CWR
+Zappies
+4
+Zappies
+57
+Рейтинг
+6%
+Использ.
+-0.2 %
+53%
+Победа
++0.0 %
+53%
+CWR
+Rascals
+5
+Rascals
+57
+Рейтинг
+5%
+Использ.
+-0.2 %
+53%
+Победа
++0.2 %
+53%
+CWR
+Battle Ram Evolution
+6
+Battle Ram Evolution
+57
+Рейтинг
+9%
+Использ.
+-0.4 %
+53%
+Победа
+-0.3 %
+53%
+CWR
+Heal Spirit
+7
+Heal Spirit
+56
+Рейтинг
+6%
+Использ.
+-0.1 %
+53%
+Победа
++0.4 %
+53%
+CWR
+Lumberjack Evolution
+8
+Lumberjack Evolution
+56
+Рейтинг
+8%
+Использ.
+-0.4 %
+52%
+Победа
+-0.4 %
+52%
+CWR
+Goblin Cage Evolution
+9
+Goblin Cage Evolution
+55
+Рейтинг
+2%
+Использ.
+-0.0 %
+53%
+Победа
++0.6 %
+53%
+CWR
+Mortar Evolution
+10
+Mortar Evolution
+55
+Рейтинг
+4%
+Использ.
+-0.2 %
+52%
+Победа
+-0.4 %
+52%
+CWR
+Zap Evolution
+11
+Zap Evolution
+55
+Рейтинг
+6%
+Использ.
+0.0 %
+52%
+Победа
++0.6 %
+52%
+CWR
+Mother Witch
+12
+Mother Witch
+55
+Рейтинг
+9%
+Использ.
+-0.4 %
+52%
+Победа
++0.1 %
+52%
+CWR
+Giant Skeleton
+13
+Giant Skeleton
+55
+Рейтинг
+8%
+Использ.
+-0.9 %
+52%
+Победа
+-0.6 %
+52%
+CWR
+Royal Ghost
+14
+Royal Ghost
+55
+Рейтинг
+4%
+Использ.
++0.7 %
+52%
+Победа
++1.1 %
+52%
+CWR
+Baby Dragon Evolution
+15
+Baby Dragon Evolution
+55
+Рейтинг
+6%
+Использ.
+-0.5 %
+52%
+Победа
++0.8 %
+52%
+CWR
+Royal Ghost Evolution
+16
+Royal Ghost Evolution
+55
+Рейтинг
+5%
+Использ.
+-0.2 %
+52%
+Победа
++0.4 %
+52%
+CWR
+Void
+17
+Void
+55
+Рейтинг
+2%
+Использ.
++1.2 %
+52%
+Победа
++3.5 %
+52%
+CWR
+Hero Bowler
+18
+Hero Bowler
+55
+Рейтинг
+8%
+Использ.
+-1.3 %
+52%
+Победа
+-0.0 %
+52%
+CWR
+Barbarian Barrel
+19
+Barbarian Barrel
+54
+Рейтинг
+21%
+Использ.
+-0.5 %
+51%
+Победа
+-0.1 %
+52%
+CWR
+Furnace
+20
+Furnace
+54
+Рейтинг
+6%
+Использ.
+-0.4 %
+52%
+Победа
+-0.1 %
+52%
+CWR
+Hero Electro Wizard
+21
+Hero Electro Wizard
+54
+Рейтинг
+9%
+Использ.
++0.5 %
+52%
+Победа
++0.3 %
+52%
+CWR
+Royal Recruits Evolution
+22
+Royal Recruits Evolution
+54
+Рейтинг
+3%
+Использ.
++0.1 %
+52%
+Победа
++0.1 %
+52%
+CWR
+Flying Machine
+23
+Flying Machine
+54
+Рейтинг
+3%
+Использ.
++0.1 %
+52%
+Победа
+-0.1 %
+52%
+CWR
+Suspicious Bush
+24
+Suspicious Bush
+54
+Рейтинг
+2%
+Использ.
++0.1 %
+52%
+Победа
++0.3 %
+52%
+CWR
+Bowler
+25
+Bowler
+53
+Рейтинг
+3%
+Использ.
++0.1 %
+52%
+Победа
++0.0 %
+52%
+CWR
+Skeleton King
+26
+Skeleton King
+53
+Рейтинг
+3%
+Использ.
++0.4 %
+52%
+Победа
++0.7 %
+52%
+CWR
+Ram Rider
+27
+Ram Rider
+53
+Рейтинг
+4%
+Использ.
++1.3 %
+52%
+Победа
++2.7 %
+52%
+CWR
+Hero Goblins
+28
+Hero Goblins
+53
+Рейтинг
+2%
+Использ.
+-0.2 %
+52%
+Победа
++0.0 %
+52%
+CWR
+Goblin Cage
+29
+Goblin Cage
+53
+Рейтинг
+2%
+Использ.
+0.0 %
+52%
+Победа
++0.1 %
+52%
+CWR
+Hero Barbarian Barrel
+30
+Hero Barbarian Barrel
+53
+Рейтинг
+3%
+Использ.
+-0.0 %
+52%
+Победа
++0.0 %
+52%
+CWR
+Lava Hound
+31
+Lava Hound
+53
+Рейтинг
+3%
+Использ.
+-0.3 %
+52%
+Победа
++1.6 %
+52%
+CWR
+P.E.K.K.A
+32
+P.E.K.K.A
+53
+Рейтинг
+3%
+Использ.
++0.2 %
+52%
+Победа
++1.1 %
+52%
+CWR
+Elixir Collector
+33
+Elixir Collector
+53
+Рейтинг
+3%
+Использ.
+-0.2 %
+52%
+Победа
++0.5 %
+52%
+CWR
+Fisherman
+34
+Fisherman
+53
+Рейтинг
+2%
+Использ.
++0.3 %
+52%
+Победа
++1.0 %
+52%
+CWR
+Skeleton Dragons
+35
+Skeleton Dragons
+53
+Рейтинг
+2%
+Использ.
+-0.1 %
+52%
+Победа
++0.4 %
+52%
+CWR
+Barbarians
+36
+Barbarians
+53
+Рейтинг
+2%
+Использ.
++0.1 %
+52%
+Победа
++0.7 %
+52%
+CWR
+Giant
+37
+Giant
+53
+Рейтинг
+2%
+Использ.
+-0.1 %
+51%
+Победа
++1.1 %
+52%
+CWR
+Hero Ice Wizard
+38
+Hero Ice Wizard
+53
+Рейтинг
+8%
+Использ.
+-1.8 %
+51%
+Победа
+-0.1 %
+51%
+CWR
+Skeleton Barrel Evolution
+39
+Skeleton Barrel Evolution
+52
+Рейтинг
+7%
+Использ.
+-0.4 %
+51%
+Победа
+-0.2 %
+51%
+CWR
+Tornado
+40
+Tornado
+52
+Рейтинг
+11%
+Использ.
+-0.8 %
+51%
+Победа
++0.5 %
+51%
+CWR
+Hero Mega Minion
+41
+Hero Mega Minion
+52
+Рейтинг
+3%
+Использ.
+-0.2 %
+51%
+Победа
++0.3 %
+51%
+CWR
+Dark Prince
+42
+Dark Prince
+52
+Рейтинг
+3%
+Использ.
+-0.2 %
+51%
+Победа
++0.2 %
+51%
+CWR
+Night Witch
+43
+Night Witch
+52
+Рейтинг
+5%
+Использ.
++0.1 %
+51%
+Победа
++0.4 %
+51%
+CWR
+Knight Evolution
+44
+Knight Evolution
+52
+Рейтинг
+4%
+Использ.
+-0.8 %
+51%
+Победа
+-0.0 %
+51%
+CWR
+Royal Hogs Evolution
+45
+Royal Hogs Evolution
+52
+Рейтинг
+6%
+Использ.
++0.8 %
+51%
+Победа
++0.5 %
+51%
+CWR
+Skeleton Army Evolution
+46
+Skeleton Army Evolution
+52
+Рейтинг
+5%
+Использ.
+-0.2 %
+51%
+Победа
++0.6 %
+51%
+CWR
+Golem
+47
+Golem
+52
+Рейтинг
+6%
+Использ.
+-0.7 %
+51%
+Победа
++0.4 %
+51%
+CWR
+Inferno Dragon Evolution
+48
+Inferno Dragon Evolution
+52
+Рейтинг
+4%
+Использ.
++0.0 %
+51%
+Победа
++0.2 %
+51%
+CWR
+Goblin Hut
+49
+Goblin Hut
+52
+Рейтинг
+6%
+Использ.
+-1.4 %
+51%
+Победа
++0.0 %
+51%
+CWR
+Phoenix
+50
+Phoenix
+52
+Рейтинг
+2%
+Использ.
+-0.0 %
+51%
+Победа
+-0.0 %
+51%
+CWR
+Goblinstein
+51
+Goblinstein
+52
+Рейтинг
+1%
+Использ.
+-0.1 %
+51%
+Победа
+-0.1 %
+51%
+CWR
+Giant Snowball Evolution
+52
+Giant Snowball Evolution
+52
+Рейтинг
+5%
+Использ.
++0.3 %
+51%
+Победа
++1.3 %
+51%
+CWR
+Electro Giant Evolution
+53
+Electro Giant Evolution
+52
+Рейтинг
+3%
+Использ.
+-0.5 %
+51%
+Победа
++0.8 %
+51%
+CWR
+Hero Giant
+54
+Hero Giant
+52
+Рейтинг
+3%
+Использ.
+-0.2 %
+51%
+Победа
++0.6 %
+51%
+CWR
+Lightning
+55
+Lightning
+51
+Рейтинг
+10%
+Использ.
+-0.3 %
+51%
+Победа
++0.2 %
+51%
+CWR
+Elite Barbarians Evolution
+56
+Elite Barbarians Evolution
+51
+Рейтинг
+6%
+Использ.
+-0.6 %
+51%
+Победа
+-0.2 %
+51%
+CWR
+Hero Balloon
+57
+Hero Balloon
+51
+Рейтинг
+4%
+Использ.
+-0.1 %
+51%
+Победа
++0.0 %
+51%
+CWR
+P.E.K.K.A Evolution
+58
+P.E.K.K.A Evolution
+51
+Рейтинг
+3%
+Использ.
++0.4 %
+51%
+Победа
++1.1 %
+51%
+CWR
+Spirit Empress
+59
+Spirit Empress
+51
+Рейтинг
+1%
+Использ.
++0.1 %
+51%
+Победа
+-0.3 %
+51%
+CWR
+Goblin Giant Evolution
+60
+Goblin Giant Evolution
+51
+Рейтинг
+1%
+Использ.
+-0.1 %
+51%
+Победа
++0.3 %
+51%
+CWR
+Minion Horde Evolution
+61
+Minion Horde Evolution
+51
+Рейтинг
+3%
+Использ.
+-0.1 %
+51%
+Победа
++0.2 %
+51%
+CWR
+Three Musketeers
+62
+Three Musketeers
+51
+Рейтинг
+1%
+Использ.
+-0.1 %
+51%
+Победа
++0.5 %
+51%
+CWR
+Giant Evolution
+63
+Giant Evolution
+51
+Рейтинг
+1%
+Использ.
+-0.0 %
+51%
+Победа
++0.7 %
+51%
+CWR
+Sparky
+64
+Sparky
+51
+Рейтинг
+4%
+Использ.
+-0.3 %
+51%
+Победа
+-0.0 %
+51%
+CWR
+Earthquake
+65
+Earthquake
+51
+Рейтинг
+5%
+Использ.
++0.7 %
+50%
+Победа
++0.4 %
+51%
+CWR
+Minion Giant
+66
+Minion Giant
+51
+Рейтинг
+3%
+Использ.
++0.1 %
+51%
+Победа
++0.2 %
+51%
+CWR
+Tombstone
+67
+Tombstone
+51
+Рейтинг
+3%
+Использ.
+-0.1 %
+51%
+Победа
+-0.1 %
+51%
+CWR
+Goblin Demolisher
+68
+Goblin Demolisher
+50
+Рейтинг
+2%
+Использ.
++0.1 %
+51%
+Победа
++0.1 %
+51%
+CWR
+Berserker
+69
+Berserker
+50
+Рейтинг
+2%
+Использ.
++0.5 %
+51%
+Победа
+-0.3 %
+51%
+CWR
+Goblin Curse
+70
+Goblin Curse
+50
+Рейтинг
+2%
+Использ.
++0.2 %
+51%
+Победа
++0.2 %
+51%
+CWR
+Graveyard
+71
+Graveyard
+50
+Рейтинг
+6%
+Использ.
+-1.3 %
+50%
+Победа
++0.6 %
+50%
+CWR
+Hunter
+72
+Hunter
+50
+Рейтинг
+2%
+Использ.
++0.0 %
+51%
+Победа
++0.2 %
+51%
+CWR
+Tower Princess
+73
+Tower Princess
+50
+Рейтинг
+94%
+Использ.
++0.3 %
+50%
+Победа
++0.0 %
+52%
+CWR
+Vines
+74
+Vines
+50
+Рейтинг
+3%
+Использ.
++0.0 %
+50%
+Победа
+-0.0 %
+50%
+CWR
+Bats Evolution
+75
+Bats Evolution
+50
+Рейтинг
+4%
+Использ.
++0.0 %
+50%
+Победа
++0.1 %
+50%
+CWR
+Fireball
+76
+Fireball
+50
+Рейтинг
+21%
+Использ.
+-0.2 %
+50%
+Победа
+-0.1 %
+50%
+CWR
+Bomb Tower
+77
+Bomb Tower
+50
+Рейтинг
+2%
+Использ.
+-0.1 %
+50%
+Победа
+-0.3 %
+50%
+CWR
+Royal Giant Evolution
+78
+Royal Giant Evolution
+50
+Рейтинг
+2%
+Использ.
++0.1 %
+50%
+Победа
++0.9 %
+50%
+CWR
+Rage
+79
+Rage
+50
+Рейтинг
+5%
+Использ.
+-0.0 %
+50%
+Победа
++0.3 %
+50%
+CWR
+Skeletons
+80
+Skeletons
+50
+Рейтинг
+21%
+Использ.
++0.3 %
+50%
+Победа
++0.1 %
+50%
+CWR
+Electro Dragon Evolution
+81
+Electro Dragon Evolution
+50
+Рейтинг
+3%
+Использ.
+-0.1 %
+50%
+Победа
+-0.2 %
+50%
+CWR
+Electro Spirit
+82
+Electro Spirit
+50
+Рейтинг
+10%
+Использ.
++0.8 %
+50%
+Победа
++0.2 %
+50%
+CWR
+Minions
+83
+Minions
+49
+Рейтинг
+5%
+Использ.
++0.0 %
+50%
+Победа
+-0.2 %
+50%
+CWR
+Barbarians Evolution
+84
+Barbarians Evolution
+49
+Рейтинг
+1%
+Использ.
++0.1 %
+50%
+Победа
+-0.3 %
+50%
+CWR
+Bomber
+85
+Bomber
+49
+Рейтинг
+3%
+Использ.
++0.1 %
+50%
+Победа
++0.3 %
+50%
+CWR
+Goblin Gang
+86
+Goblin Gang
+49
+Рейтинг
+11%
+Использ.
++0.4 %
+50%
+Победа
+-0.3 %
+50%
+CWR
+Arrows
+87
+Arrows
+49
+Рейтинг
+27%
+Использ.
+-0.1 %
+50%
+Победа
+-0.3 %
+50%
+CWR
+Zap
+88
+Zap
+49
+Рейтинг
+13%
+Использ.
++0.3 %
+50%
+Победа
++0.1 %
+50%
+CWR
+Hero Dark Prince
+89
+Hero Dark Prince
+49
+Рейтинг
+2%
+Использ.
+-0.2 %
+50%
+Победа
++0.2 %
+50%
+CWR
+Balloon
+90
+Balloon
+49
+Рейтинг
+2%
+Использ.
+-0.1 %
+50%
+Победа
+-0.3 %
+50%
+CWR
+Knight
+91
+Knight
+49
+Рейтинг
+5%
+Использ.
++0.3 %
+50%
+Победа
++0.1 %
+50%
+CWR
+Royal Hogs
+92
+Royal Hogs
+49
+Рейтинг
+1%
+Использ.
++0.1 %
+50%
+Победа
++0.2 %
+50%
+CWR
+Goblin Barrel Evolution
+93
+Goblin Barrel Evolution
+49
+Рейтинг
+7%
+Использ.
++0.2 %
+50%
+Победа
+-0.2 %
+50%
+CWR
+Magic Archer
+94
+Magic Archer
+49
+Рейтинг
+1%
+Использ.
++0.1 %
+50%
+Победа
++0.9 %
+50%
+CWR
+Freeze
+95
+Freeze
+49
+Рейтинг
+3%
+Использ.
++0.0 %
+50%
+Победа
+-0.1 %
+50%
+CWR
+Royal Delivery
+96
+Royal Delivery
+49
+Рейтинг
+4%
+Использ.
++0.8 %
+50%
+Победа
++1.2 %
+50%
+CWR
+Golden Knight
+97
+Golden Knight
+49
+Рейтинг
+3%
+Использ.
++0.3 %
+50%
+Победа
++1.0 %
+50%
+CWR
+Ice Golem
+98
+Ice Golem
+49
+Рейтинг
+3%
+Использ.
+-0.1 %
+50%
+Победа
+-0.1 %
+50%
+CWR
+Cannon Evolution
+99
+Cannon Evolution
+49
+Рейтинг
+8%
+Использ.
+-0.2 %
+50%
+Победа
+-0.5 %
+50%
+CWR
+Furnace Evolution
+100
+Furnace Evolution
+49
+Рейтинг
+5%
+Использ.
+-1.2 %
+50%
+Победа
+-0.9 %
+50%
+CWR
+Mega Minion
+101
+Mega Minion
+49
+Рейтинг
+1%
+Использ.
+-0.1 %
+50%
+Победа
++0.5 %
+50%
+CWR
+Guards
+102
+Guards
+49
+Рейтинг
+4%
+Использ.
+-0.0 %
+50%
+Победа
++0.1 %
+50%
+CWR
+Electro Wizard
+103
+Electro Wizard
+48
+Рейтинг
+5%
+Использ.
+-0.2 %
+50%
+Победа
+-0.3 %
+50%
+CWR
+Princess Evolution
+104
+Princess Evolution
+48
+Рейтинг
+3%
+Использ.
++0.1 %
+50%
+Победа
++0.1 %
+50%
+CWR
+Prince
+105
+Prince
+48
+Рейтинг
+3%
+Использ.
++0.1 %
+50%
+Победа
++0.2 %
+50%
+CWR
+Giant Snowball
+106
+Giant Snowball
+48
+Рейтинг
+2%
+Использ.
++0.0 %
+50%
+Победа
++0.6 %
+50%
+CWR
+Mighty Miner
+107
+Mighty Miner
+48
+Рейтинг
+3%
+Использ.
+-0.1 %
+50%
+Победа
+-0.4 %
+50%
+CWR
+Wall Breakers Evolution
+108
+Wall Breakers Evolution
+48
+Рейтинг
+3%
+Использ.
++0.3 %
+50%
+Победа
++0.3 %
+50%
+CWR
+Lumberjack
+109
+Lumberjack
+48
+Рейтинг
+2%
+Использ.
+0.0 %
+50%
+Победа
+-0.7 %
+50%
+CWR
+Hunter Evolution
+110
+Hunter Evolution
+48
+Рейтинг
+1%
+Использ.
++0.1 %
+50%
+Победа
++0.8 %
+50%
+CWR
+Goblins
+111
+Goblins
+48
+Рейтинг
+1%
+Использ.
+-0.0 %
+50%
+Победа
+-0.3 %
+50%
+CWR
+Ice Wizard
+112
+Ice Wizard
+48
+Рейтинг
+1%
+Использ.
+-0.0 %
+50%
+Победа
++0.5 %
+50%
+CWR
+Wall Breakers
+113
+Wall Breakers
+48
+Рейтинг
+3%
+Использ.
+-0.1 %
+49%
+Победа
+-0.1 %
+49%
+CWR
+Royal Chef
+114
+Royal Chef
+48
+Рейтинг
+2%
+Использ.
+-0.3 %
+49%
+Победа
+-0.1 %
+49%
+CWR
+Monk
+115
+Monk
+48
+Рейтинг
+2%
+Использ.
++0.1 %
+49%
+Победа
++0.2 %
+49%
+CWR
+Ice Spirit
+116
+Ice Spirit
+47
+Рейтинг
+13%
+Использ.
++1.2 %
+49%
+Победа
+-0.2 %
+49%
+CWR
+Archers Evolution
+117
+Archers Evolution
+47
+Рейтинг
+3%
+Использ.
+-0.1 %
+49%
+Победа
+-0.5 %
+49%
+CWR
+Bomber Evolution
+118
+Bomber Evolution
+47
+Рейтинг
+1%
+Использ.
+-0.0 %
+50%
+Победа
++0.9 %
+50%
+CWR
+Poison
+119
+Poison
+47
+Рейтинг
+9%
+Использ.
+-1.4 %
+49%
+Победа
+-0.3 %
+49%
+CWR
+Cannon
+120
+Cannon
+47
+Рейтинг
+8%
+Использ.
++1.0 %
+49%
+Победа
++0.6 %
+49%
+CWR
+Hero Mini P.E.K.K.A
+121
+Hero Mini P.E.K.K.A
+47
+Рейтинг
+7%
+Использ.
+-0.8 %
+49%
+Победа
+-0.2 %
+49%
+CWR
+The Log
+122
+The Log
+47
+Рейтинг
+25%
+Использ.
++0.3 %
+49%
+Победа
+-0.1 %
+49%
+CWR
+Wizard Evolution
+123
+Wizard Evolution
+47
+Рейтинг
+3%
+Использ.
+0.0 %
+49%
+Победа
++0.2 %
+49%
+CWR
+Royal Recruits
+124
+Royal Recruits
+47
+Рейтинг
+1%
+Использ.
++0.0 %
+49%
+Победа
+-1.0 %
+49%
+CWR
+Musketeer Evolution
+125
+Musketeer Evolution
+47
+Рейтинг
+4%
+Использ.
+-0.1 %
+49%
+Победа
+-0.8 %
+49%
+CWR
+Hero Berserker
+126
+Hero Berserker
+47
+Рейтинг
+2%
+Использ.
+-0.0 %
+49%
+Победа
+-0.6 %
+49%
+CWR
+Archer Queen
+127
+Archer Queen
+47
+Рейтинг
+4%
+Использ.
++0.7 %
+49%
+Победа
+-1.7 %
+49%
+CWR
+Executioner Evolution
+128
+Executioner Evolution
+47
+Рейтинг
+3%
+Использ.
++0.3 %
+49%
+Победа
++0.3 %
+49%
+CWR
+Hero Tombstone
+129
+Hero Tombstone
+47
+Рейтинг
+2%
+Использ.
++0.0 %
+49%
+Победа
+-0.2 %
+49%
+CWR
+Mini P.E.K.K.A
+130
+Mini P.E.K.K.A
+47
+Рейтинг
+5%
+Использ.
++0.2 %
+49%
+Победа
+-0.3 %
+49%
+CWR
+Princess
+131
+Princess
+47
+Рейтинг
+6%
+Использ.
++0.0 %
+49%
+Победа
+-0.4 %
+49%
+CWR
+X-Bow
+132
+X-Bow
+47
+Рейтинг
+3%
+Использ.
+-0.1 %
+49%
+Победа
++2.5 %
+49%
+CWR
+Skeletons Evolution
+133
+Skeletons Evolution
+46
+Рейтинг
+4%
+Использ.
++0.0 %
+49%
+Победа
+-0.0 %
+49%
+CWR
+Fire Spirit
+134
+Fire Spirit
+46
+Рейтинг
+3%
+Использ.
++0.2 %
+49%
+Победа
++1.3 %
+49%
+CWR
+Battle Healer
+135
+Battle Healer
+46
+Рейтинг
+1%
+Использ.
+0.0 %
+49%
+Победа
+-0.2 %
+49%
+CWR
+Hero Knight
+136
+Hero Knight
+46
+Рейтинг
+9%
+Использ.
++0.0 %
+49%
+Победа
+-0.1 %
+49%
+CWR
+Inferno Tower
+137
+Inferno Tower
+46
+Рейтинг
+5%
+Использ.
++0.1 %
+49%
+Победа
+-0.4 %
+49%
+CWR
+Rocket
+138
+Rocket
+46
+Рейтинг
+5%
+Использ.
++0.2 %
+49%
+Победа
+-0.2 %
+49%
+CWR
+Spear Goblins
+139
+Spear Goblins
+46
+Рейтинг
+1%
+Использ.
+-0.0 %
+49%
+Победа
++0.4 %
+49%
+CWR
+Goblin Drill Evolution
+140
+Goblin Drill Evolution
+46
+Рейтинг
+3%
+Использ.
+-0.1 %
+49%
+Победа
++1.4 %
+49%
+CWR
+Dart Goblin
+141
+Dart Goblin
+46
+Рейтинг
+8%
+Использ.
++0.1 %
+49%
+Победа
+-0.2 %
+48%
+CWR
+Battle Ram
+142
+Battle Ram
+45
+Рейтинг
+1%
+Использ.
++0.1 %
+49%
+Победа
++0.4 %
+49%
+CWR
+Barbarian King
+143
+Barbarian King
+45
+Рейтинг
+3%
+Использ.
++2.6 %
+48%
+Победа
++48.4 %
+48%
+CWR
+Elixir Golem
+144
+Elixir Golem
+45
+Рейтинг
+3%
+Использ.
+-0.1 %
+48%
+Победа
++1.2 %
+48%
+CWR
+Witch Evolution
+145
+Witch Evolution
+45
+Рейтинг
+9%
+Использ.
+-0.1 %
+48%
+Победа
+-0.4 %
+48%
+CWR
+Hero Ice Golem
+146
+Hero Ice Golem
+45
+Рейтинг
+1%
+Использ.
+-0.1 %
+48%
+Победа
+-1.2 %
+48%
+CWR
+Miner
+147
+Miner
+45
+Рейтинг
+5%
+Использ.
+-0.4 %
+48%
+Победа
++1.1 %
+48%
+CWR
+Tesla Evolution
+148
+Tesla Evolution
+45
+Рейтинг
+6%
+Использ.
++0.2 %
+48%
+Победа
++0.0 %
+48%
+CWR
+Baby Dragon
+149
+Baby Dragon
+44
+Рейтинг
+2%
+Использ.
+-0.1 %
+48%
+Победа
+-0.4 %
+48%
+CWR
+Little Prince
+150
+Little Prince
+44
+Рейтинг
+1%
+Использ.
++0.2 %
+48%
+Победа
++0.2 %
+48%
+CWR
+Hero Musketeer
+151
+Hero Musketeer
+44
+Рейтинг
+3%
+Использ.
+-0.1 %
+48%
+Победа
+-0.4 %
+48%
+CWR
+Mega Knight Evolution
+152
+Mega Knight Evolution
+44
+Рейтинг
+8%
+Использ.
++0.4 %
+48%
+Победа
+-0.5 %
+48%
+CWR
+Hog Rider
+153
+Hog Rider
+43
+Рейтинг
+14%
+Использ.
++0.4 %
+48%
+Победа
+-1.0 %
+47%
+CWR
+Mega Knight
+154
+Mega Knight
+43
+Рейтинг
+2%
+Использ.
++0.1 %
+48%
+Победа
+-0.5 %
+48%
+CWR
+Executioner
+155
+Executioner
+43
+Рейтинг
+1%
+Использ.
++0.1 %
+48%
+Победа
++1.0 %
+48%
+CWR
+Dart Goblin Evolution
+156
+Dart Goblin Evolution
+43
+Рейтинг
+2%
+Использ.
+-0.1 %
+48%
+Победа
+-0.4 %
+47%
+CWR
+Ronin
+157
+Ronin
+42
+Рейтинг
+5%
+Использ.
++0.6 %
+47%
+Победа
+-0.4 %
+47%
+CWR
+Hero Magic Archer
+158
+Hero Magic Archer
+42
+Рейтинг
+1%
+Использ.
+0.0 %
+47%
+Победа
++0.8 %
+47%
+CWR
+Inferno Dragon
+159
+Inferno Dragon
+42
+Рейтинг
+1%
+Использ.
+-0.1 %
+47%
+Победа
+-0.8 %
+47%
+CWR
+Cannoneer
+160
+Cannoneer
+42
+Рейтинг
+1%
+Использ.
+-0.0 %
+48%
+Победа
+-0.1 %
+48%
+CWR
+Bats
+161
+Bats
+42
+Рейтинг
+5%
+Использ.
++0.3 %
+47%
+Победа
+-0.4 %
+47%
+CWR
+Boss Bandit
+162
+Boss Bandit
+42
+Рейтинг
+1%
+Использ.
++0.1 %
+47%
+Победа
+-0.6 %
+47%
+CWR
+Hero Valkyrie
+163
+Hero Valkyrie
+42
+Рейтинг
+11%
+Использ.
+-0.9 %
+47%
+Победа
+-0.8 %
+47%
+CWR
+Firecracker Evolution
+164
+Firecracker Evolution
+42
+Рейтинг
+7%
+Использ.
+-0.2 %
+47%
+Победа
+-0.7 %
+47%
+CWR
+Goblin Machine
+165
+Goblin Machine
+42
+Рейтинг
+0%
+Использ.
+0.0 %
+48%
+Победа
++0.5 %
+48%
+CWR
+Skeleton Army
+166
+Skeleton Army
+42
+Рейтинг
+4%
+Использ.
++0.0 %
+47%
+Победа
+-0.7 %
+47%
+CWR
+Dagger Duchess
+167
+Dagger Duchess
+41
+Рейтинг
+3%
+Использ.
++0.0 %
+47%
+Победа
+-0.1 %
+47%
+CWR
+Valkyrie Evolution
+168
+Valkyrie Evolution
+41
+Рейтинг
+3%
+Использ.
+-0.1 %
+47%
+Победа
+-0.5 %
+47%
+CWR
+Musketeer
+169
+Musketeer
+40
+Рейтинг
+1%
+Использ.
+-0.1 %
+47%
+Победа
+-1.4 %
+47%
+CWR
+Clone
+170
+Clone
+40
+Рейтинг
+1%
+Использ.
++0.0 %
+47%
+Победа
+-0.6 %
+47%
+CWR
+Goblin Barrel
+171
+Goblin Barrel
+40
+Рейтинг
+5%
+Использ.
++0.1 %
+46%
+Победа
+-0.9 %
+46%
+CWR
+Archers
+172
+Archers
+40
+Рейтинг
+1%
+Использ.
++0.2 %
+47%
+Победа
+-0.8 %
+46%
+CWR
+Electro Giant
+173
+Electro Giant
+40
+Рейтинг
+1%
+Использ.
+-0.2 %
+47%
+Победа
++0.8 %
+47%
+CWR
+Mortar
+174
+Mortar
+39
+Рейтинг
+0%
+Использ.
++0.0 %
+47%
+Победа
++1.3 %
+47%
+CWR
+Tesla
+175
+Tesla
+39
+Рейтинг
+4%
+Использ.
++0.1 %
+46%
+Победа
+-0.3 %
+46%
+CWR
+Hero Wizard
+176
+Hero Wizard
+39
+Рейтинг
+3%
+Использ.
+-0.0 %
+46%
+Победа
+-0.3 %
+46%
+CWR
+Rune Giant
+177
+Rune Giant
+39
+Рейтинг
+0%
+Использ.
++0.1 %
+46%
+Победа
++0.5 %
+46%
+CWR
+Ice Spirit Evolution
+178
+Ice Spirit Evolution
+38
+Рейтинг
+0%
+Использ.
++0.0 %
+46%
+Победа
+-1.1 %
+46%
+CWR
+Skeleton Barrel
+179
+Skeleton Barrel
+38
+Рейтинг
+2%
+Использ.
+-0.3 %
+46%
+Победа
+-0.6 %
+46%
+CWR
+Valkyrie
+180
+Valkyrie
+38
+Рейтинг
+2%
+Использ.
++0.1 %
+45%
+Победа
+-0.5 %
+45%
+CWR
+Royal Giant
+181
+Royal Giant
+37
+Рейтинг
+0%
+Использ.
+-0.0 %
+46%
+Победа
++0.7 %
+46%
+CWR
+Elite Barbarians
+182
+Elite Barbarians
+37
+Рейтинг
+1%
+Использ.
++0.0 %
+45%
+Победа
+-1.2 %
+45%
+CWR
+Firecracker
+183
+Firecracker
+37
+Рейтинг
+3%
+Использ.
++0.1 %
+45%
+Победа
+-0.7 %
+45%
+CWR
+Barbarian Hut
+184
+Barbarian Hut
+36
+Рейтинг
+0%
+Использ.
+0.0 %
+46%
+Победа
++0.3 %
+46%
+CWR
+Minion Horde
+185
+Minion Horde
+36
+Рейтинг
+1%
+Использ.
++0.0 %
+45%
+Победа
+-0.3 %
+45%
+CWR
+Goblin Drill
+186
+Goblin Drill
+33
+Рейтинг
+1%
+Использ.
+-0.2 %
+44%
+Победа
++2.7 %
+44%
+CWR
+Electro Dragon
+187
+Electro Dragon
+33
+Рейтинг
+0%
+Использ.
+0.0 %
+44%
+Победа
+-0.9 %
+44%
+CWR
+Wizard
+188
+Wizard
+32
+Рейтинг
+1%
+Использ.
+0.0 %
+43%
+Победа
+-1.1 %
+43%
+CWR
+Mirror
+189
+Mirror
+32
+Рейтинг
+1%
+Использ.
+-0.1 %
+43%
+Победа
+-0.3 %
+43%
+CWR
+Witch
+190
+Witch
+32
+Рейтинг
+1%
+Использ.
+0.0 %
+43%
+Победа
+-1.0 %
+43%
+CWR
+Mirror Evolution
+191
+Mirror Evolution
+30
+Рейтинг
+1%
+Использ.
+-0.5 %
+42%
+Победа
+-0.7 %
+42%
+CWR
+Goblin Giant
+192
+Goblin Giant
+30
+Рейтинг
+0%
+Использ.
+-0.2 %
+43%
+Победа
++2.0 %
+43%
+CWR

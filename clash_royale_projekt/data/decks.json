@@ -1,0 +1,2892 @@
+[
+  {
+    "id": 1,
+    "name": "Battle Ram Bridge Spam #1",
+    "win_rate": 61.4,
+    "avg_elixir": 4.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Battle Ram Evolution",
+      "Hero Bowler",
+      "Lumberjack Evolution",
+      "Giant Skeleton",
+      "Mother Witch",
+      "Bandit",
+      "Zappies",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Royal Hogs Queen Cycle",
+    "win_rate": 56.6,
+    "avg_elixir": 3.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Knight",
+      "Royal Hogs Evolution",
+      "Archer Queen Evolution",
+      "Fireball",
+      "Goblin Hut",
+      "Skeletons",
+      "Electro Spirit",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Mortar Skarrel Control",
+    "win_rate": 57.7,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Skeleton Barrel Evolution",
+      "Hero Ice Wizard",
+      "Mortar Evolution",
+      "Cannon Cart",
+      "Fireball",
+      "Goblin Gang",
+      "Rascals",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Battle Ram Furnace Spam",
+    "win_rate": 57.2,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Battle Ram Evolution",
+      "Hero Electro Wizard",
+      "Lumberjack Evolution",
+      "Giant Skeleton",
+      "Bandit",
+      "Furnace",
+      "Arrows",
+      "Heal Spirit"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Electro Giant Lightning Chef",
+    "win_rate": 57.4,
+    "avg_elixir": 4.4,
+    "tower": "Royal Chef",
+    "cards": [
+      "Electro Giant Evolution",
+      "Hero Bowler",
+      "Baby Dragon Evolution",
+      "Mother Witch",
+      "Lightning",
+      "Goblin Hut",
+      "Tornado",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Giant Graveyard Witch",
+    "win_rate": 56.7,
+    "avg_elixir": 4.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Witch Evolution",
+      "Hero Bowler",
+      "Giant Snowball Evolution",
+      "Graveyard",
+      "Giant",
+      "Guards",
+      "Zappies",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Royal Hogs EQ Cannoneer",
+    "win_rate": 54.7,
+    "avg_elixir": 2.9,
+    "tower": "Cannoneer",
+    "cards": [
+      "Earthquake",
+      "Royal Hogs Evolution",
+      "Archer Queen Evolution",
+      "Skeletons",
+      "Ice Spirit",
+      "Royal Delivery",
+      "The Log",
+      "Cannon"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Graveyard Furnace Control",
+    "win_rate": 55.1,
+    "avg_elixir": 3.3,
+    "tower": "Tower Princess",
+    "cards": [
+      "Furnace Evolution",
+      "Hero Ice Wizard",
+      "Knight Evolution",
+      "Graveyard",
+      "Poison",
+      "Goblin Hut",
+      "Skeletons",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Log Bait Duchess",
+    "win_rate": 55.0,
+    "avg_elixir": 2.8,
+    "tower": "Dagger Duchess",
+    "cards": [
+      "Goblin Barrel Evolution",
+      "Hero Valkyrie",
+      "Skeleton Army Evolution",
+      "Wall Breakers",
+      "Princess",
+      "Dart Goblin",
+      "Ice Spirit",
+      "Cannon"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Golem Miner Skeleton King",
+    "win_rate": 55.0,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Skeleton Army Evolution",
+      "Skeleton King",
+      "Inferno Dragon Evolution",
+      "Golem",
+      "Miner",
+      "Night Witch",
+      "Goblin Curse",
+      "Zap"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Royal Giant Fisherman",
+    "win_rate": 54.1,
+    "avg_elixir": 3.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Giant Evolution",
+      "Hero Barbarian Barrel",
+      "Royal Ghost Evolution",
+      "Hunter",
+      "Fisherman",
+      "Fireball",
+      "Skeletons",
+      "Electro Spirit"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Classic Bait Knight",
+    "win_rate": 54.2,
+    "avg_elixir": 2.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Barrel Evolution",
+      "Hero Knight",
+      "Skeleton Army Evolution",
+      "Princess",
+      "Dart Goblin",
+      "Ice Spirit",
+      "The Log",
+      "Inferno Tower"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Hog EQ Cannoneer Cycle",
+    "win_rate": 53.1,
+    "avg_elixir": 2.6,
+    "tower": "Cannoneer",
+    "cards": [
+      "Firecracker Evolution",
+      "Mighty Miner",
+      "Cannon Evolution",
+      "Hog Rider",
+      "Earthquake",
+      "Skeletons",
+      "Electro Spirit",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Hog EQ Tesla Cycle",
+    "win_rate": 52.5,
+    "avg_elixir": 2.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Firecracker Evolution",
+      "Mighty Miner",
+      "Tesla Evolution",
+      "Hog Rider",
+      "Earthquake",
+      "Skeletons",
+      "Electro Spirit",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "X-Bow Tesla Knight",
+    "win_rate": 51.4,
+    "avg_elixir": 3.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Archers Evolution",
+      "Hero Knight",
+      "Tesla Evolution",
+      "X-Bow",
+      "Fireball",
+      "Skeletons",
+      "Electro Spirit",
+      "The Log"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Minion Giant Queen Control",
+    "win_rate": 50.9,
+    "avg_elixir": 3.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Minion Giant",
+      "Skeletons Evolution",
+      "Archer Queen Evolution",
+      "Void",
+      "Knight",
+      "Goblin Hut",
+      "Fire Spirit",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Rocket Bait Princess Evo",
+    "win_rate": 50.1,
+    "avg_elixir": 3.3,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Barrel Evolution",
+      "Hero Knight",
+      "Princess Evolution",
+      "Rocket",
+      "Goblin Gang",
+      "Ice Spirit",
+      "The Log",
+      "Inferno Tower"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Hog 2.6 Musketeer Evo",
+    "win_rate": 49.8,
+    "avg_elixir": 2.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Cannon Evolution",
+      "Hero Musketeer",
+      "Skeletons Evolution",
+      "Hog Rider",
+      "Fireball",
+      "Ice Golem",
+      "Ice Spirit",
+      "The Log"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Royal Hogs Queen EQ",
+    "win_rate": 49.5,
+    "avg_elixir": 2.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Hogs Evolution",
+      "Archer Queen",
+      "Cannon Evolution",
+      "Earthquake",
+      "Skeletons",
+      "Ice Spirit",
+      "Royal Delivery",
+      "The Log"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Goblin Drill Demolisher",
+    "win_rate": 48.5,
+    "avg_elixir": 2.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Drill Evolution",
+      "Hero Knight",
+      "Giant Snowball Evolution",
+      "Goblin Demolisher",
+      "Poison",
+      "Fire Spirit",
+      "Skeletons",
+      "Tesla"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "LavaLoon Evo",
+    "win_rate": 55.4,
+    "avg_elixir": 4.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Lava Hound",
+      "Balloon Evolution",
+      "Mega Minion",
+      "Skeleton Dragons",
+      "Tombstone",
+      "Guards",
+      "Fireball",
+      "Zap"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "P.E.K.K.A Bridge Spam Evo",
+    "win_rate": 53.8,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "P.E.K.K.A Evolution",
+      "Battle Ram Evolution",
+      "Bandit",
+      "Royal Ghost",
+      "Electro Wizard",
+      "Magic Archer",
+      "Fireball",
+      "Zap"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Giant Graveyard Bowler",
+    "win_rate": 54.8,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Giant Evolution",
+      "Graveyard",
+      "Bowler",
+      "Night Witch",
+      "Mega Minion",
+      "Ice Wizard",
+      "Poison",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Golem Night Witch Chef",
+    "win_rate": 53.6,
+    "avg_elixir": 4.3,
+    "tower": "Royal Chef",
+    "cards": [
+      "Golem",
+      "Night Witch",
+      "Baby Dragon Evolution",
+      "Mega Minion",
+      "Lumberjack",
+      "Tornado",
+      "Lightning",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Miner Wall Breakers Control",
+    "win_rate": 53.9,
+    "avg_elixir": 2.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Miner",
+      "Wall Breakers Evolution",
+      "Valkyrie",
+      "Bomb Tower",
+      "Bats Evolution",
+      "Spear Goblins",
+      "Fireball",
+      "The Log"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Recruits Hogs Split",
+    "win_rate": 54.3,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Recruits Evolution",
+      "Royal Hogs",
+      "Flying Machine",
+      "Goblin Cage Evolution",
+      "Zappies",
+      "Barbarian Barrel",
+      "Fireball",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Ram Rider Control",
+    "win_rate": 53.4,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Ram Rider",
+      "Mini P.E.K.K.A",
+      "Hero Electro Wizard",
+      "Dark Prince",
+      "Magic Archer",
+      "Tornado",
+      "Lightning",
+      "The Log"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Goblin Giant Sparky",
+    "win_rate": 54.0,
+    "avg_elixir": 4.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Giant Evolution",
+      "Sparky",
+      "Dark Prince",
+      "Mini P.E.K.K.A",
+      "Electro Wizard",
+      "Minions",
+      "Zap Evolution",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Dart Goblin Bait Cycle",
+    "win_rate": 52.9,
+    "avg_elixir": 2.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Barrel",
+      "Princess",
+      "Dart Goblin Evolution",
+      "Ice Spirit Evolution",
+      "Skeletons",
+      "Cannon",
+      "Rocket",
+      "The Log"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Giant Double Prince",
+    "win_rate": 52.7,
+    "avg_elixir": 4.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Giant",
+      "Prince",
+      "Dark Prince",
+      "Mega Minion",
+      "Electro Wizard",
+      "Zap",
+      "Poison",
+      "Fireball"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Hog Mighty Miner EQ",
+    "win_rate": 53.7,
+    "avg_elixir": 3.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Hog Rider",
+      "Firecracker Evolution",
+      "Mighty Miner",
+      "Tesla Evolution",
+      "Skeletons",
+      "Ice Spirit",
+      "Earthquake",
+      "The Log"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Lava Hound Miner Control",
+    "win_rate": 54.4,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Lava Hound",
+      "Miner",
+      "Inferno Dragon Evolution",
+      "Guards",
+      "Tombstone",
+      "Zap",
+      "Fireball",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Monk Royal Giant",
+    "win_rate": 54.6,
+    "avg_elixir": 3.4,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Giant Evolution",
+      "Monk",
+      "Phoenix",
+      "Fisherman",
+      "Electro Spirit",
+      "Skeletons Evolution",
+      "Lightning",
+      "The Log"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Goblinstein Control",
+    "win_rate": 54.9,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblinstein",
+      "Cannon Cart",
+      "Lumberjack Evolution",
+      "Electro Spirit",
+      "Skeletons",
+      "Tornado",
+      "Poison",
+      "The Log"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Boss Bandit Bridge Spam",
+    "win_rate": 55.2,
+    "avg_elixir": 3.7,
+    "tower": "Tower Princess",
+    "cards": [
+      "Boss Bandit",
+      "Battle Ram Evolution",
+      "Royal Ghost Evolution",
+      "Electro Wizard",
+      "Magic Archer",
+      "Fireball",
+      "Zap",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Suspicious Bush Cycle",
+    "win_rate": 52.8,
+    "avg_elixir": 2.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Suspicious Bush",
+      "Wall Breakers Evolution",
+      "Knight Evolution",
+      "Dart Goblin",
+      "Skeletons",
+      "Ice Spirit",
+      "Earthquake",
+      "The Log"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Rune Giant Beatdown",
+    "win_rate": 53.5,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Rune Giant",
+      "Prince",
+      "Mega Minion",
+      "Electro Dragon Evolution",
+      "Skeletons",
+      "Rage",
+      "Zap",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Goblin Machine Control",
+    "win_rate": 53.2,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Machine",
+      "Dark Prince",
+      "Firecracker Evolution",
+      "Guards",
+      "Tesla Evolution",
+      "Fireball",
+      "Zap",
+      "The Log"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Skeleton King Graveyard",
+    "win_rate": 53.8,
+    "avg_elixir": 3.5,
+    "tower": "Tower Princess",
+    "cards": [
+      "Skeleton King",
+      "Graveyard",
+      "Cannon Cart",
+      "Bomb Tower",
+      "Electro Spirit",
+      "Goblins",
+      "Poison",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Little Prince Hog Cycle",
+    "win_rate": 53.3,
+    "avg_elixir": 3.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Hog Rider",
+      "Little Prince",
+      "Knight Evolution",
+      "Cannon Evolution",
+      "Skeletons",
+      "Ice Spirit",
+      "Fireball",
+      "The Log"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Mortar Evo Cycle",
+    "win_rate": 52.7,
+    "avg_elixir": 3.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Mortar Evolution",
+      "Firecracker Evolution",
+      "Knight Evolution",
+      "Ice Spirit",
+      "Skeletons",
+      "Cannon Cart",
+      "Rocket",
+      "The Log"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Spirit Empress Control",
+    "win_rate": 54.1,
+    "avg_elixir": 3.5,
+    "tower": "Tower Princess",
+    "cards": [
+      "Spirit Empress",
+      "Miner",
+      "Hero Valkyrie",
+      "Electro Wizard",
+      "Skeletons",
+      "Ice Spirit",
+      "Poison",
+      "The Log"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Three Musketeers Pump",
+    "win_rate": 52.3,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Three Musketeers",
+      "Elixir Collector",
+      "Battle Ram Evolution",
+      "Royal Ghost",
+      "Heal Spirit",
+      "Barbarians Evolution",
+      "Fireball",
+      "Zap"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Elixir Golem Healer",
+    "win_rate": 53.4,
+    "avg_elixir": 3.3,
+    "tower": "Tower Princess",
+    "cards": [
+      "Elixir Golem",
+      "Battle Healer",
+      "Electro Dragon Evolution",
+      "Night Witch",
+      "Skeleton Dragons",
+      "Tornado",
+      "Rage",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Balloon Freeze Lumberjack",
+    "win_rate": 52.8,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Balloon Evolution",
+      "Lumberjack Evolution",
+      "Bowler",
+      "Electro Dragon",
+      "Inferno Dragon",
+      "Bats",
+      "Freeze",
+      "Tornado"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Goblin Drill Valkyrie Cycle",
+    "win_rate": 53.2,
+    "avg_elixir": 2.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Drill Evolution",
+      "Valkyrie Evolution",
+      "Bomber Evolution",
+      "Skeletons",
+      "Ice Spirit",
+      "Tesla",
+      "Poison",
+      "The Log"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Mega Knight Skeleton Barrel",
+    "win_rate": 52.2,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Mega Knight Evolution",
+      "Skeleton Barrel Evolution",
+      "Inferno Dragon",
+      "Bats",
+      "Goblin Gang",
+      "Spear Goblins",
+      "Zap",
+      "Fireball"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Mortar Bait Cannon Cart",
+    "win_rate": 52.6,
+    "avg_elixir": 3.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Mortar Evolution",
+      "Skeleton Barrel Evolution",
+      "Cannon Cart",
+      "Spear Goblins",
+      "Minions",
+      "Bats Evolution",
+      "Fireball",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Splashyard Tombstone Evo",
+    "win_rate": 54.2,
+    "avg_elixir": 3.5,
+    "tower": "Tower Princess",
+    "cards": [
+      "Graveyard",
+      "Ice Wizard",
+      "Hero Tombstone",
+      "Baby Dragon Evolution",
+      "Knight",
+      "Tornado",
+      "Poison",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Ronin Royal Ghost Control",
+    "win_rate": 53.0,
+    "avg_elixir": 3.2,
+    "tower": "Tower Princess",
+    "cards": [
+      "Ronin",
+      "Royal Ghost Evolution",
+      "Fisherman",
+      "Hunter",
+      "Skeletons",
+      "Ice Spirit",
+      "Fireball",
+      "The Log"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Barbarian King Ram Chef",
+    "win_rate": 55.6,
+    "avg_elixir": 4.4,
+    "tower": "Royal Chef",
+    "cards": [
+      "Battle Ram Evolution",
+      "Barbarian King",
+      "Lumberjack Evolution",
+      "Bandit",
+      "Bowler",
+      "Mother Witch",
+      "Zappies",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Barbarian King Ram Rider",
+    "win_rate": 59.7,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Wizard Evolution",
+      "Barbarian King",
+      "Zap Evolution",
+      "Ram Rider",
+      "Royal Ghost",
+      "Bats",
+      "Guards",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Barbarian King Hogs Chef",
+    "win_rate": 66.0,
+    "avg_elixir": 4.6,
+    "tower": "Royal Chef",
+    "cards": [
+      "Royal Hogs Evolution",
+      "Hero Electro Wizard",
+      "Barbarian King",
+      "Royal Ghost",
+      "Fisherman",
+      "Bowler",
+      "Mother Witch",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Barbarian King Inferno Ram",
+    "win_rate": 53.6,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Lumberjack Evolution",
+      "Barbarian King",
+      "Inferno Dragon Evolution",
+      "Ram Rider",
+      "Bandit",
+      "Heal Spirit",
+      "Barbarian Barrel",
+      "Zap"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Barbarian King Ronin Spam",
+    "win_rate": 54.5,
+    "avg_elixir": 4.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Ghost Evolution",
+      "Barbarian King",
+      "Executioner Evolution",
+      "Ram Rider",
+      "Ronin",
+      "Zappies",
+      "Lightning",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Pump Bow Queen",
+    "win_rate": 54.4,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "X-Bow",
+      "Archer Queen",
+      "Mini P.E.K.K.A",
+      "Skeletons",
+      "Fire Spirit",
+      "Electro Spirit",
+      "Elixir Collector",
+      "The Log"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Queen Bow Tesla",
+    "win_rate": 53.8,
+    "avg_elixir": 3.0,
+    "tower": "Cannoneer",
+    "cards": [
+      "X-Bow",
+      "Archer Queen",
+      "Knight",
+      "Skeletons",
+      "Ice Spirit",
+      "Tesla",
+      "Fireball",
+      "The Log"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Ice Bow Tesla",
+    "win_rate": 54.9,
+    "avg_elixir": 3.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "X-Bow",
+      "Valkyrie",
+      "Ice Wizard",
+      "Skeletons",
+      "Tesla",
+      "Rocket",
+      "Tornado",
+      "The Log"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Graveyard Giant Skeleton Berserker",
+    "win_rate": 55.2,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Graveyard",
+      "Giant Skeleton",
+      "Berserker",
+      "Furnace",
+      "Bats",
+      "Goblin Hut",
+      "Poison",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Queen Bow Electro Spirit",
+    "win_rate": 53.6,
+    "avg_elixir": 3.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "X-Bow",
+      "Archer Queen",
+      "Knight",
+      "Skeletons",
+      "Electro Spirit",
+      "Tesla",
+      "Fireball",
+      "The Log"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Graveyard Control Goblin Hut",
+    "win_rate": 55.0,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Graveyard",
+      "Knight",
+      "Bowler",
+      "Furnace",
+      "Skeletons",
+      "Goblin Hut",
+      "Poison",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Royal Giant Skeleton King",
+    "win_rate": 54.3,
+    "avg_elixir": 4.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Giant",
+      "Skeleton King",
+      "Fisherman",
+      "Witch",
+      "Zappies",
+      "Tombstone",
+      "Fireball",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Giant Graveyard Night Witch",
+    "win_rate": 55.4,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Graveyard",
+      "Giant",
+      "Bowler",
+      "Musketeer",
+      "Night Witch",
+      "Guards",
+      "Arrows",
+      "Giant Snowball"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Goblin Barrel Rascals Mirror",
+    "win_rate": 52.9,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Barrel",
+      "Rascals",
+      "Bowler",
+      "Furnace",
+      "Minion Horde",
+      "Mirror",
+      "Fireball",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Goblin Barrel Mini PEKKA Mirror",
+    "win_rate": 52.4,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Barrel",
+      "Mini P.E.K.K.A",
+      "Rascals",
+      "Bowler",
+      "Furnace",
+      "Minion Horde",
+      "Mirror",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Log Bait Mirror",
+    "win_rate": 53.1,
+    "avg_elixir": 3.4,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Barrel",
+      "Knight",
+      "Princess",
+      "Goblin Gang",
+      "Inferno Tower",
+      "Mirror",
+      "Rocket",
+      "The Log"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Elixir Golem Skeleton King Rage",
+    "win_rate": 55.6,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Elixir Golem",
+      "Skeleton King",
+      "Night Witch",
+      "Electro Dragon",
+      "Skeleton Army",
+      "Rage",
+      "Lightning",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Balloon Cycle Miner",
+    "win_rate": 53.7,
+    "avg_elixir": 3.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Balloon",
+      "Miner",
+      "Ice Golem",
+      "Musketeer",
+      "Bats",
+      "Bomb Tower",
+      "Barbarian Barrel",
+      "Giant Snowball"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Giant Sparky Mini PEKKA",
+    "win_rate": 54.0,
+    "avg_elixir": 4.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Giant",
+      "Sparky",
+      "Mini P.E.K.K.A",
+      "Minion Horde",
+      "Minions",
+      "Skeleton Army",
+      "Arrows",
+      "Zap"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "E-Barbs Rage Mirror",
+    "win_rate": 52.6,
+    "avg_elixir": 3.4,
+    "tower": "Tower Princess",
+    "cards": [
+      "Elite Barbarians",
+      "Skeletons",
+      "Electro Spirit",
+      "Heal Spirit",
+      "Elixir Collector",
+      "Freeze",
+      "Rage",
+      "Mirror"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Minion Giant Mortar Cart",
+    "win_rate": 54.2,
+    "avg_elixir": 4.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Minion Giant",
+      "Mortar",
+      "Cannon Cart",
+      "Rascals",
+      "Ice Wizard",
+      "Minion Horde",
+      "Fireball",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Minion Giant Ronin Vines",
+    "win_rate": 55.1,
+    "avg_elixir": 4.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Minion Giant",
+      "Ronin",
+      "Spirit Empress",
+      "Dark Prince",
+      "Royal Ghost",
+      "Mother Witch",
+      "Vines",
+      "Giant Snowball"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Minion Giant Lava Hound Chef",
+    "win_rate": 54.6,
+    "avg_elixir": 4.5,
+    "tower": "Royal Chef",
+    "cards": [
+      "Minion Giant",
+      "Lava Hound",
+      "Barbarians",
+      "Skeleton Dragons",
+      "Mega Minion",
+      "Tombstone",
+      "Fireball",
+      "Zap"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Minion Giant Goblinstein",
+    "win_rate": 54.8,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Minion Giant",
+      "Goblinstein",
+      "Ice Wizard",
+      "Bats",
+      "Skeletons",
+      "Goblin Hut",
+      "Fireball",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Minion Giant Golden Knight",
+    "win_rate": 55.3,
+    "avg_elixir": 4.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Minion Giant",
+      "Golden Knight",
+      "Royal Recruits",
+      "Zappies",
+      "Firecracker",
+      "Goblin Cage",
+      "Arrows",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Golden Knight PEKKA Ram",
+    "win_rate": 54.5,
+    "avg_elixir": 4.3,
+    "tower": "Tower Princess",
+    "cards": [
+      "Battle Ram",
+      "Golden Knight",
+      "P.E.K.K.A",
+      "Royal Ghost",
+      "Electro Wizard",
+      "Mother Witch",
+      "Minions",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Queen Mega Knight Wall Breakers",
+    "win_rate": 53.9,
+    "avg_elixir": 4.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Wall Breakers",
+      "Archer Queen",
+      "Mega Knight",
+      "Prince",
+      "Bandit",
+      "Minions",
+      "Arrows",
+      "Zap"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Graveyard Giant Witch Minions",
+    "win_rate": 55.0,
+    "avg_elixir": 4.3,
+    "tower": "Tower Princess",
+    "cards": [
+      "Graveyard",
+      "Giant",
+      "Mini P.E.K.K.A",
+      "Bowler",
+      "Witch",
+      "Minions",
+      "Arrows",
+      "Giant Snowball"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Mortar Goblinstein Horde",
+    "win_rate": 54.4,
+    "avg_elixir": 4.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Mortar",
+      "Goblinstein",
+      "Cannon Cart",
+      "Mother Witch",
+      "Minion Horde",
+      "Goblin Gang",
+      "Fireball",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "3M Battle Ram Horde",
+    "win_rate": 53.5,
+    "avg_elixir": 4.4,
+    "tower": "Tower Princess",
+    "cards": [
+      "Battle Ram",
+      "Three Musketeers",
+      "Dark Prince",
+      "Bandit",
+      "Ice Golem",
+      "Minion Horde",
+      "Elixir Collector",
+      "Zap"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "LavaLoon Bomber Minions",
+    "win_rate": 55.2,
+    "avg_elixir": 4.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Balloon",
+      "Lava Hound",
+      "Inferno Dragon",
+      "Minions",
+      "Bomber",
+      "Skeleton Army",
+      "Fireball",
+      "Giant Snowball"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Ronin Royal Hogs Hut",
+    "win_rate": 54.1,
+    "avg_elixir": 4.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Hogs",
+      "Ronin",
+      "Skeleton Dragons",
+      "Skeletons",
+      "Electro Spirit",
+      "Goblin Hut",
+      "Fireball",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Mortar Bait Ronin Rascals",
+    "win_rate": 53.4,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Skeleton Barrel",
+      "Mortar",
+      "Ronin",
+      "Rascals",
+      "Minions",
+      "Goblins",
+      "Fireball",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "3.3 X-Bow Ronin Cycle",
+    "win_rate": 52.8,
+    "avg_elixir": 3.3,
+    "tower": "Tower Princess",
+    "cards": [
+      "X-Bow",
+      "Ronin",
+      "Archers",
+      "Skeletons",
+      "Electro Spirit",
+      "Tesla",
+      "Fireball",
+      "The Log"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Ronin Mega Knight Spam",
+    "win_rate": 54.7,
+    "avg_elixir": 4.5,
+    "tower": "Tower Princess",
+    "cards": [
+      "Battle Ram",
+      "Ronin",
+      "Mega Knight",
+      "Mother Witch",
+      "Zappies",
+      "Skeleton Dragons",
+      "Goblins",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Ronin Golden Knight Ghost",
+    "win_rate": 55.5,
+    "avg_elixir": 4.4,
+    "tower": "Tower Princess",
+    "cards": [
+      "Battle Ram",
+      "Golden Knight",
+      "Ronin",
+      "Royal Ghost",
+      "Bandit",
+      "Mother Witch",
+      "Zappies",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Mortar Skarrel Cannon Cart",
+    "win_rate": 53.2,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Skeleton Barrel",
+      "Mortar",
+      "Cannon Cart",
+      "Rascals",
+      "Minions",
+      "Goblins",
+      "Fireball",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "C.H.A.O.S Golem Barrel Vines",
+    "win_rate": 53.6,
+    "avg_elixir": 4.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Barrel",
+      "Golem",
+      "Goblin Demolisher",
+      "Electro Wizard",
+      "Furnace",
+      "Baby Dragon",
+      "Vines",
+      "The Log"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "C.H.A.O.S Drill Witch Hut",
+    "win_rate": 53.1,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Drill",
+      "Witch",
+      "Dart Goblin",
+      "Goblin Hut",
+      "Tombstone",
+      "Barbarian Hut",
+      "Poison",
+      "The Log"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "C.H.A.O.S Rune Giant Barrel",
+    "win_rate": 52.7,
+    "avg_elixir": 4.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Barrel",
+      "Rune Giant",
+      "Goblin Demolisher",
+      "Rascals",
+      "Furnace",
+      "Barbarian Hut",
+      "Vines",
+      "The Log"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "C.H.A.O.S Golem Furnace Vines",
+    "win_rate": 53.4,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Barrel",
+      "Golem",
+      "Electro Wizard",
+      "Furnace",
+      "Baby Dragon",
+      "Electro Spirit",
+      "Vines",
+      "The Log"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Royal Hogs Ghost Wizard Lightning",
+    "win_rate": 54.3,
+    "avg_elixir": 4.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Hogs",
+      "Royal Ghost",
+      "Wizard",
+      "Goblins",
+      "Electro Spirit",
+      "Goblin Hut",
+      "Lightning",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Inferno Dragon Loon Freeze",
+    "win_rate": 53.8,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Balloon",
+      "Knight",
+      "Bowler",
+      "Inferno Dragon",
+      "Baby Dragon",
+      "Freeze",
+      "Tornado",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Royal Recruits Cage Hogs",
+    "win_rate": 54.6,
+    "avg_elixir": 4.4,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Hogs",
+      "Royal Recruits",
+      "Zappies",
+      "Firecracker",
+      "Goblins",
+      "Goblin Cage",
+      "Arrows",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Royal Hogs Ghost Furnace",
+    "win_rate": 54.0,
+    "avg_elixir": 4.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Hogs",
+      "Royal Ghost",
+      "Furnace",
+      "Goblins",
+      "Electro Spirit",
+      "Goblin Hut",
+      "Lightning",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Battle Ram Giant Skeleton Vines",
+    "win_rate": 55.4,
+    "avg_elixir": 4.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Battle Ram",
+      "Giant Skeleton",
+      "Dark Prince",
+      "Royal Ghost",
+      "Wizard",
+      "Mother Witch",
+      "Vines",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Lava Loon Valkyrie Void",
+    "win_rate": 55.1,
+    "avg_elixir": 4.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Balloon",
+      "Lava Hound",
+      "Valkyrie",
+      "Inferno Dragon",
+      "Bomber",
+      "Goblins",
+      "Void",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Royal Hogs Royal Ghost Wizard",
+    "win_rate": 54.2,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Hogs",
+      "Royal Ghost",
+      "Wizard",
+      "Skeletons",
+      "Electro Spirit",
+      "Goblin Hut",
+      "Lightning",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Goblin Drill Tesla Demolisher",
+    "win_rate": 52.9,
+    "avg_elixir": 3.1,
+    "tower": "Cannoneer",
+    "cards": [
+      "Goblin Drill",
+      "Goblin Demolisher",
+      "Knight",
+      "Goblins",
+      "Fire Spirit",
+      "Tesla",
+      "Poison",
+      "The Log"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Valkyrie Inferno Lava Loon",
+    "win_rate": 54.8,
+    "avg_elixir": 4.3,
+    "tower": "Tower Princess",
+    "cards": [
+      "Balloon",
+      "Lava Hound",
+      "Valkyrie",
+      "Inferno Dragon",
+      "Skeleton Dragons",
+      "Guards",
+      "Fireball",
+      "Zap"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Hog Firecracker Mighty EQ",
+    "win_rate": 52.6,
+    "avg_elixir": 2.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Hog Rider",
+      "Mighty Miner",
+      "Firecracker",
+      "Goblins",
+      "Electro Spirit",
+      "Cannon",
+      "Earthquake",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Battle Ram Bowler Lumberjack #2",
+    "win_rate": 57.5,
+    "avg_elixir": 4.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Lumberjack Evolution",
+      "Hero Bowler",
+      "Battle Ram Evolution",
+      "Bandit",
+      "Arrows",
+      "Zappies",
+      "Mother Witch",
+      "Giant Skeleton"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Royal Hogs Recruits Hero BarBarrel",
+    "win_rate": 57.4,
+    "avg_elixir": 4.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Hogs Evolution",
+      "Hero Barbarian Barrel",
+      "Royal Recruits Evolution",
+      "Arrows",
+      "Zappies",
+      "Flying Machine",
+      "Goblin Cage",
+      "Fireball"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Battle Ram Hero eWiz Furnace",
+    "win_rate": 56.7,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Lumberjack Evolution",
+      "Hero Electro Wizard",
+      "Battle Ram Evolution",
+      "Heal Spirit",
+      "Bandit",
+      "Arrows",
+      "Furnace",
+      "Giant Skeleton"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Mortar Skarrel Hero Ice Wiz",
+    "win_rate": 56.2,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Skeleton Barrel Evolution",
+      "Hero Ice Wizard",
+      "Mortar Evolution",
+      "Barbarian Barrel",
+      "Goblin Gang",
+      "Fireball",
+      "Rascals",
+      "Cannon Cart"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Giant Snowball Witch Bowler",
+    "win_rate": 56.8,
+    "avg_elixir": 4.1,
+    "tower": "Royal Chef",
+    "cards": [
+      "Giant Snowball Evolution",
+      "Hero Bowler",
+      "Witch Evolution",
+      "Arrows",
+      "Mini P.E.K.K.A",
+      "Zappies",
+      "Giant",
+      "Graveyard"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Battle Ram PEKKA Hero eWiz",
+    "win_rate": 56.3,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Battle Ram Evolution",
+      "Hero Electro Wizard",
+      "P.E.K.K.A Evolution",
+      "Zap",
+      "Bandit",
+      "Royal Ghost",
+      "Magic Archer",
+      "Fireball"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Electro Giant Baby Dragon Bowler",
+    "win_rate": 55.9,
+    "avg_elixir": 4.4,
+    "tower": "Tower Princess",
+    "cards": [
+      "Baby Dragon Evolution",
+      "Hero Bowler",
+      "Electro Giant Evolution",
+      "Barbarian Barrel",
+      "Tornado",
+      "Mother Witch",
+      "Goblin Hut",
+      "Lightning"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Battle Ram Queen Pump",
+    "win_rate": 61.7,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Battle Ram Evolution",
+      "Archer Queen Evolution",
+      "Heal Spirit",
+      "Bandit",
+      "Royal Ghost",
+      "Arrows",
+      "Barbarians",
+      "Elixir Collector"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Ram Rider PEKKA Snowball Evo",
+    "win_rate": 60.0,
+    "avg_elixir": 4.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Giant Snowball Evolution",
+      "Hero Electro Wizard",
+      "Baby Dragon Evolution",
+      "Barbarian Barrel",
+      "Bandit",
+      "Ram Rider",
+      "Lightning",
+      "P.E.K.K.A"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Skarmy Skarrel Bush Control",
+    "win_rate": 60.8,
+    "avg_elixir": 3.4,
+    "tower": "Tower Princess",
+    "cards": [
+      "Skeleton Army Evolution",
+      "Skeleton Barrel Evolution",
+      "Suspicious Bush",
+      "Dart Goblin",
+      "Vines",
+      "Skeleton King",
+      "Mother Witch",
+      "Rascals"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Golem eDragon Hero Berserker",
+    "win_rate": 59.8,
+    "avg_elixir": 4.5,
+    "tower": "Tower Princess",
+    "cards": [
+      "Electro Dragon Evolution",
+      "Hero Berserker",
+      "Elite Barbarians Evolution",
+      "Barbarian Barrel",
+      "Tornado",
+      "Skeleton Dragons",
+      "Elixir Collector",
+      "Golem"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Goblin Giant Sparky Hero Mini PEKKA",
+    "win_rate": 59.2,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Zap Evolution",
+      "Hero Mini P.E.K.K.A",
+      "Goblin Giant Evolution",
+      "Heal Spirit",
+      "Rage",
+      "Dark Prince",
+      "Electro Wizard",
+      "Sparky"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Mortar Skarrel Skeleton King",
+    "win_rate": 59.1,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Skeleton Barrel Evolution",
+      "Mortar Evolution",
+      "Barbarian Barrel",
+      "Dart Goblin",
+      "Skeleton King",
+      "Fireball",
+      "Rascals",
+      "Cannon Cart"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "X-Bow Tesla Queen Void",
+    "win_rate": 59.1,
+    "avg_elixir": 3.4,
+    "tower": "Cannoneer",
+    "cards": [
+      "Tesla Evolution",
+      "Archer Queen Evolution",
+      "Skeletons",
+      "Electro Spirit",
+      "The Log",
+      "Knight",
+      "Void",
+      "X-Bow"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Mortar Skarrel Minions",
+    "win_rate": 58.0,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Skeleton Barrel Evolution",
+      "Hero Ice Wizard",
+      "Mortar Evolution",
+      "Barbarian Barrel",
+      "Minions",
+      "Fireball",
+      "Rascals",
+      "Cannon Cart"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Skarrel Bush Hero Goblins",
+    "win_rate": 57.3,
+    "avg_elixir": 3.3,
+    "tower": "Tower Princess",
+    "cards": [
+      "Dart Goblin Evolution",
+      "Hero Goblins",
+      "Skeleton Barrel Evolution",
+      "Suspicious Bush",
+      "The Log",
+      "Royal Ghost",
+      "Rascals",
+      "Rocket"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Electro Giant Knight Tornado",
+    "win_rate": 58.3,
+    "avg_elixir": 4.3,
+    "tower": "Tower Princess",
+    "cards": [
+      "Baby Dragon Evolution",
+      "Hero Bowler",
+      "Electro Giant Evolution",
+      "Barbarian Barrel",
+      "Knight",
+      "Tornado",
+      "Goblin Hut",
+      "Lightning"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "Lumberloon Hero Balloon Freeze",
+    "win_rate": 57.9,
+    "avg_elixir": 4.0,
+    "tower": "Tower Princess",
+    "cards": [
+      "Inferno Dragon Evolution",
+      "Hero Balloon",
+      "Electro Dragon Evolution",
+      "Barbarian Barrel",
+      "Tornado",
+      "Lumberjack",
+      "Freeze",
+      "Bowler"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Lava Hound Hero Mega Minion",
+    "win_rate": 57.2,
+    "avg_elixir": 4.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Zap Evolution",
+      "Hero Mega Minion",
+      "Baby Dragon Evolution",
+      "Tombstone",
+      "Fireball",
+      "Balloon",
+      "Barbarians",
+      "Lava Hound"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "X-Bow Hero Knight Cycle",
+    "win_rate": 54.8,
+    "avg_elixir": 3.7,
+    "tower": "Tower Princess",
+    "cards": [
+      "Knight Evolution",
+      "Hero Knight",
+      "Archers Evolution",
+      "X-Bow",
+      "Tesla Evolution",
+      "Skeletons Evolution",
+      "Fireball",
+      "The Log"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Giant Graveyard Hero Giant",
+    "win_rate": 53.9,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Giant Evolution",
+      "Hero Giant",
+      "Graveyard",
+      "Bowler",
+      "Night Witch",
+      "Mega Minion",
+      "Poison",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "PEKKA Ram Hero Mini PEKKA",
+    "win_rate": 54.6,
+    "avg_elixir": 3.7,
+    "tower": "Tower Princess",
+    "cards": [
+      "P.E.K.K.A Evolution",
+      "Hero Mini P.E.K.K.A",
+      "Battle Ram Evolution",
+      "Bandit",
+      "Royal Ghost Evolution",
+      "Electro Wizard",
+      "Zap Evolution",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Hog Musketeer Evo Hero",
+    "win_rate": 53.2,
+    "avg_elixir": 3.4,
+    "tower": "Tower Princess",
+    "cards": [
+      "Musketeer Evolution",
+      "Hero Musketeer",
+      "Hog Rider",
+      "Ice Golem",
+      "Cannon Evolution",
+      "Skeletons",
+      "Ice Spirit Evolution",
+      "The Log"
+    ]
+  },
+  {
+    "id": 125,
+    "name": "Royal Giant Wizard Hunter Evo",
+    "win_rate": 54.4,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Wizard Evolution",
+      "Hero Wizard",
+      "Royal Giant Evolution",
+      "Fisherman",
+      "Hunter Evolution",
+      "Lightning",
+      "Skeletons",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Hog Ice Golem Hero Cycle",
+    "win_rate": 53.5,
+    "avg_elixir": 3.1,
+    "tower": "Cannoneer",
+    "cards": [
+      "Hero Ice Golem",
+      "Hog Rider",
+      "Firecracker Evolution",
+      "Wall Breakers Evolution",
+      "Cannon",
+      "Skeletons",
+      "Ice Spirit",
+      "The Log"
+    ]
+  },
+  {
+    "id": 127,
+    "name": "Log Bait Hero Goblins",
+    "win_rate": 54.1,
+    "avg_elixir": 3.3,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Barrel Evolution",
+      "Hero Goblins",
+      "Dart Goblin Evolution",
+      "Princess Evolution",
+      "Goblin Gang",
+      "Inferno Tower",
+      "Rocket",
+      "The Log"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "LavaLoon Hero Mega Minion Chef",
+    "win_rate": 54.7,
+    "avg_elixir": 4.0,
+    "tower": "Royal Chef",
+    "cards": [
+      "Lava Hound",
+      "Balloon Evolution",
+      "Hero Mega Minion",
+      "Baby Dragon Evolution",
+      "Tombstone",
+      "Fireball",
+      "Zap Evolution",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 129,
+    "name": "Royal Giant Hero BarBarrel",
+    "win_rate": 54.2,
+    "avg_elixir": 3.5,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Giant Evolution",
+      "Hero Barbarian Barrel",
+      "Fisherman",
+      "Hunter",
+      "Electro Spirit",
+      "Skeletons",
+      "Lightning",
+      "The Log"
+    ]
+  },
+  {
+    "id": 130,
+    "name": "Bridge Spam Hero Magic Archer",
+    "win_rate": 55.0,
+    "avg_elixir": 3.7,
+    "tower": "Tower Princess",
+    "cards": [
+      "Battle Ram Evolution",
+      "Hero Magic Archer",
+      "Royal Ghost Evolution",
+      "Bandit",
+      "Electro Wizard",
+      "Fireball",
+      "Zap Evolution",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "Balloon Hero Balloon Freeze",
+    "win_rate": 53.8,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Balloon Evolution",
+      "Hero Balloon",
+      "Lumberjack Evolution",
+      "Bowler",
+      "Inferno Dragon Evolution",
+      "Freeze",
+      "Tornado",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 132,
+    "name": "Bridge Spam Hero Dark Prince",
+    "win_rate": 54.3,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Battle Ram Evolution",
+      "Hero Dark Prince",
+      "Royal Ghost Evolution",
+      "Electro Wizard",
+      "Magic Archer",
+      "Fireball",
+      "Zap",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 133,
+    "name": "Giant Skeleton Bowler Chef",
+    "win_rate": 55.2,
+    "avg_elixir": 4.1,
+    "tower": "Royal Chef",
+    "cards": [
+      "Battle Ram Evolution",
+      "Hero Bowler",
+      "Lumberjack Evolution",
+      "Giant Skeleton",
+      "Mother Witch",
+      "Bandit",
+      "Zappies",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 134,
+    "name": "Splashyard Hero Tombstone",
+    "win_rate": 54.5,
+    "avg_elixir": 3.5,
+    "tower": "Tower Princess",
+    "cards": [
+      "Graveyard",
+      "Hero Tombstone",
+      "Ice Wizard",
+      "Baby Dragon Evolution",
+      "Knight Evolution",
+      "Tornado",
+      "Poison",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 135,
+    "name": "Recruits Hogs Hero Berserker",
+    "win_rate": 53.6,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Hogs Evolution",
+      "Hero Berserker",
+      "Royal Recruits Evolution",
+      "Zappies",
+      "Flying Machine",
+      "Goblin Cage Evolution",
+      "Fireball",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Log Bait Hero Valkyrie",
+    "win_rate": 53.4,
+    "avg_elixir": 3.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Barrel Evolution",
+      "Hero Valkyrie",
+      "Valkyrie Evolution",
+      "Princess",
+      "Dart Goblin",
+      "Ice Spirit",
+      "Cannon",
+      "The Log"
+    ]
+  },
+  {
+    "id": 137,
+    "name": "Mortar Skarrel Hero Ice Wizard #2",
+    "win_rate": 54.6,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Skeleton Barrel Evolution",
+      "Hero Ice Wizard",
+      "Mortar Evolution",
+      "Cannon Cart",
+      "Fireball",
+      "Goblin Gang",
+      "Rascals",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Battle Ram Hero eWiz Furnace Evo",
+    "win_rate": 55.1,
+    "avg_elixir": 3.7,
+    "tower": "Tower Princess",
+    "cards": [
+      "Battle Ram Evolution",
+      "Hero Electro Wizard",
+      "Lumberjack Evolution",
+      "Giant Skeleton",
+      "Bandit",
+      "Furnace Evolution",
+      "Arrows",
+      "Heal Spirit"
+    ]
+  },
+  {
+    "id": 139,
+    "name": "Hog Bomber Evo Cannoneer",
+    "win_rate": 53.1,
+    "avg_elixir": 2.9,
+    "tower": "Cannoneer",
+    "cards": [
+      "Hog Rider",
+      "Firecracker Evolution",
+      "Cannon Evolution",
+      "Bomber Evolution",
+      "Skeletons",
+      "Ice Spirit",
+      "Earthquake",
+      "The Log"
+    ]
+  },
+  {
+    "id": 140,
+    "name": "Recruits Hogs Barbarians Evo",
+    "win_rate": 54.0,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Recruits Evolution",
+      "Royal Hogs",
+      "Barbarians Evolution",
+      "Flying Machine",
+      "Goblin Cage Evolution",
+      "Zappies",
+      "Fireball",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 141,
+    "name": "Mega Knight Skarrel Bats Evo",
+    "win_rate": 53.7,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Mega Knight Evolution",
+      "Skeleton Barrel Evolution",
+      "Bats Evolution",
+      "Inferno Dragon Evolution",
+      "Goblin Gang",
+      "Spear Goblins",
+      "Zap",
+      "Fireball"
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Electro Giant eDragon Evo",
+    "win_rate": 54.4,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Electro Giant Evolution",
+      "Electro Dragon Evolution",
+      "Baby Dragon Evolution",
+      "Golden Knight",
+      "Tornado",
+      "Goblin Hut",
+      "Lightning",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 143,
+    "name": "Goblin Drill Bomber Snowball Evo",
+    "win_rate": 53.3,
+    "avg_elixir": 3.3,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Drill Evolution",
+      "Knight Evolution",
+      "Giant Snowball Evolution",
+      "Bomber Evolution",
+      "Skeletons",
+      "Ice Spirit",
+      "Poison",
+      "The Log"
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Bridge Spam Executioner Evo",
+    "win_rate": 54.9,
+    "avg_elixir": 3.7,
+    "tower": "Tower Princess",
+    "cards": [
+      "Battle Ram Evolution",
+      "Lumberjack Evolution",
+      "Executioner Evolution",
+      "Royal Ghost Evolution",
+      "Bandit",
+      "Tornado",
+      "Lightning",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Graveyard Skarmy Witch Evo",
+    "win_rate": 53.5,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Skeleton Army Evolution",
+      "Skeleton King",
+      "Witch Evolution",
+      "Graveyard",
+      "Bowler",
+      "Guards",
+      "Poison",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 146,
+    "name": "Royal Hogs Queen Recruits Evo",
+    "win_rate": 54.2,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Hogs Evolution",
+      "Archer Queen Evolution",
+      "Royal Recruits Evolution",
+      "Zappies",
+      "Flying Machine",
+      "Fireball",
+      "Arrows",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Hog Tesla Knight Ice Spirit Evo",
+    "win_rate": 53.0,
+    "avg_elixir": 3.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Hog Rider",
+      "Firecracker Evolution",
+      "Knight Evolution",
+      "Tesla Evolution",
+      "Skeletons",
+      "Ice Spirit Evolution",
+      "Earthquake",
+      "The Log"
+    ]
+  },
+  {
+    "id": 148,
+    "name": "Giant Skeleton Loon Clone",
+    "win_rate": 53.8,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Giant Skeleton",
+      "Balloon Evolution",
+      "Lumberjack Evolution",
+      "Clone",
+      "Night Witch",
+      "Bats",
+      "Arrows",
+      "Giant Snowball"
+    ]
+  },
+  {
+    "id": 149,
+    "name": "LavaLoon Clone Chef",
+    "win_rate": 54.1,
+    "avg_elixir": 4.1,
+    "tower": "Royal Chef",
+    "cards": [
+      "Lava Hound",
+      "Balloon Evolution",
+      "Clone",
+      "Night Witch",
+      "Skeleton Dragons",
+      "Tombstone",
+      "Fireball",
+      "Zap"
+    ]
+  },
+  {
+    "id": 150,
+    "name": "Giant Graveyard Clone",
+    "win_rate": 53.6,
+    "avg_elixir": 3.7,
+    "tower": "Tower Princess",
+    "cards": [
+      "Giant",
+      "Graveyard",
+      "Clone",
+      "Night Witch",
+      "Lumberjack",
+      "Bats",
+      "Poison",
+      "Giant Snowball"
+    ]
+  },
+  {
+    "id": 151,
+    "name": "Triple Evo Bait",
+    "win_rate": 52.9,
+    "avg_elixir": 3.4,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Barrel Evolution",
+      "Princess Evolution",
+      "Dart Goblin Evolution",
+      "Knight Evolution",
+      "Goblin Gang",
+      "Inferno Tower",
+      "Rocket",
+      "The Log"
+    ]
+  },
+  {
+    "id": 152,
+    "name": "PEKKA Executioner Evo Spam",
+    "win_rate": 54.3,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "P.E.K.K.A Evolution",
+      "Battle Ram Evolution",
+      "Royal Ghost Evolution",
+      "Executioner Evolution",
+      "Electro Wizard",
+      "Tornado",
+      "Lightning",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 153,
+    "name": "Mortar Minion Horde Evo",
+    "win_rate": 53.4,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Mortar Evolution",
+      "Skeleton Barrel Evolution",
+      "Minion Horde Evolution",
+      "Rascals",
+      "Cannon Cart",
+      "Fireball",
+      "Goblin Gang",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 154,
+    "name": "Royal Hogs Queen Evo Cycle",
+    "win_rate": 53.2,
+    "avg_elixir": 3.5,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Hogs Evolution",
+      "Archer Queen Evolution",
+      "Cannon Evolution",
+      "Skeletons Evolution",
+      "Ice Spirit Evolution",
+      "Earthquake",
+      "Royal Delivery",
+      "The Log"
+    ]
+  },
+  {
+    "id": 155,
+    "name": "Golem Dual Dragon Evo",
+    "win_rate": 54.0,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Golem",
+      "Night Witch",
+      "Baby Dragon Evolution",
+      "Electro Dragon Evolution",
+      "Lumberjack Evolution",
+      "Tornado",
+      "Lightning",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 156,
+    "name": "Goblin Giant Sparky Zap Evo",
+    "win_rate": 53.7,
+    "avg_elixir": 3.7,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Giant Evolution",
+      "Sparky",
+      "Zap Evolution",
+      "Dark Prince",
+      "Mini P.E.K.K.A",
+      "Electro Wizard",
+      "Minions",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 157,
+    "name": "Miner Wall Breakers Valk Evo",
+    "win_rate": 53.1,
+    "avg_elixir": 3.3,
+    "tower": "Tower Princess",
+    "cards": [
+      "Miner",
+      "Wall Breakers Evolution",
+      "Bats Evolution",
+      "Valkyrie Evolution",
+      "Bomb Tower",
+      "Spear Goblins",
+      "Fireball",
+      "The Log"
+    ]
+  },
+  {
+    "id": 158,
+    "name": "Royal Giant Hunter Evo",
+    "win_rate": 54.5,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Giant Evolution",
+      "Hunter Evolution",
+      "Fisherman",
+      "Royal Ghost Evolution",
+      "Electro Spirit",
+      "Skeletons Evolution",
+      "Lightning",
+      "The Log"
+    ]
+  },
+  {
+    "id": 159,
+    "name": "3M Barbarians Evo Pump",
+    "win_rate": 53.5,
+    "avg_elixir": 3.7,
+    "tower": "Tower Princess",
+    "cards": [
+      "Three Musketeers",
+      "Elixir Collector",
+      "Battle Ram Evolution",
+      "Barbarians Evolution",
+      "Royal Ghost Evolution",
+      "Heal Spirit",
+      "Fireball",
+      "Zap Evolution"
+    ]
+  },
+  {
+    "id": 160,
+    "name": "Elixir Golem eDragon Evo #2",
+    "win_rate": 53.8,
+    "avg_elixir": 3.6,
+    "tower": "Tower Princess",
+    "cards": [
+      "Elixir Golem",
+      "Battle Healer",
+      "Electro Dragon Evolution",
+      "Night Witch",
+      "Skeleton Dragons",
+      "Tornado",
+      "Rage",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 161,
+    "name": "Lumberloon eDragon Inferno Evo",
+    "win_rate": 54.2,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Balloon Evolution",
+      "Lumberjack Evolution",
+      "Electro Dragon Evolution",
+      "Inferno Dragon Evolution",
+      "Bowler",
+      "Freeze",
+      "Tornado",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 162,
+    "name": "Goblin Drill Snowball Evo Cycle",
+    "win_rate": 53.3,
+    "avg_elixir": 3.1,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Drill Evolution",
+      "Valkyrie Evolution",
+      "Bomber Evolution",
+      "Giant Snowball Evolution",
+      "Skeletons",
+      "Ice Spirit",
+      "Poison",
+      "The Log"
+    ]
+  },
+  {
+    "id": 163,
+    "name": "Mega Knight Skarrel Zap Evo",
+    "win_rate": 53.9,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Mega Knight Evolution",
+      "Skeleton Barrel Evolution",
+      "Inferno Dragon Evolution",
+      "Bats Evolution",
+      "Goblin Gang",
+      "Spear Goblins",
+      "Zap Evolution",
+      "Fireball"
+    ]
+  },
+  {
+    "id": 164,
+    "name": "Mortar Skarrel Bats Evo",
+    "win_rate": 53.6,
+    "avg_elixir": 3.4,
+    "tower": "Tower Princess",
+    "cards": [
+      "Mortar Evolution",
+      "Skeleton Barrel Evolution",
+      "Bats Evolution",
+      "Cannon Cart",
+      "Spear Goblins",
+      "Minions",
+      "Fireball",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 165,
+    "name": "Splashyard Witch Evo",
+    "win_rate": 54.4,
+    "avg_elixir": 3.7,
+    "tower": "Tower Princess",
+    "cards": [
+      "Graveyard",
+      "Ice Wizard",
+      "Baby Dragon Evolution",
+      "Knight Evolution",
+      "Witch Evolution",
+      "Tornado",
+      "Poison",
+      "Barbarian Barrel"
+    ]
+  },
+  {
+    "id": 166,
+    "name": "Ronin Hunter Evo Cycle",
+    "win_rate": 53.7,
+    "avg_elixir": 3.5,
+    "tower": "Tower Princess",
+    "cards": [
+      "Ronin",
+      "Royal Ghost Evolution",
+      "Fisherman",
+      "Hunter Evolution",
+      "Skeletons Evolution",
+      "Ice Spirit",
+      "Fireball",
+      "The Log"
+    ]
+  },
+  {
+    "id": 167,
+    "name": "Barbarian King Wizard Evo Spam",
+    "win_rate": 54.6,
+    "avg_elixir": 3.9,
+    "tower": "Tower Princess",
+    "cards": [
+      "Battle Ram Evolution",
+      "Barbarian King",
+      "Lumberjack Evolution",
+      "Wizard Evolution",
+      "Bandit",
+      "Mother Witch",
+      "Zappies",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 168,
+    "name": "Barbarian King Royal Hogs Evo",
+    "win_rate": 54.1,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Royal Hogs Evolution",
+      "Archer Queen Evolution",
+      "Barbarian King",
+      "Royal Ghost Evolution",
+      "Fisherman",
+      "Bowler",
+      "Mother Witch",
+      "Arrows"
+    ]
+  },
+  {
+    "id": 169,
+    "name": "X-Bow Quad Evo Cycle",
+    "win_rate": 53.4,
+    "avg_elixir": 3.4,
+    "tower": "Tower Princess",
+    "cards": [
+      "X-Bow",
+      "Archers Evolution",
+      "Tesla Evolution",
+      "Knight Evolution",
+      "Skeletons Evolution",
+      "Ice Spirit Evolution",
+      "Fireball",
+      "The Log"
+    ]
+  },
+  {
+    "id": 170,
+    "name": "Log Bait Quad Evo",
+    "win_rate": 54.3,
+    "avg_elixir": 3.8,
+    "tower": "Tower Princess",
+    "cards": [
+      "Goblin Barrel Evolution",
+      "Princess Evolution",
+      "Dart Goblin Evolution",
+      "Skeleton Army Evolution",
+      "Goblin Gang",
+      "Inferno Tower",
+      "Rocket",
+      "The Log"
+    ]
+  }
+]

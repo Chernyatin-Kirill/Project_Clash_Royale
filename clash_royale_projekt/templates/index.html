@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clash Royale — Каталог карт</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <style>
+    .top-nav {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .top-nav .nav-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      background: rgba(30, 41, 59, 0.75);
+      color: inherit;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+    .top-nav .nav-link:hover {
+      border-color: #38bdf8;
+    }
+    .top-nav .nav-link.active {
+      background: #38bdf8;
+      border-color: #38bdf8;
+      color: #06121e;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <h1>Каталог карт Clash Royale</h1>
+    <p class="subtitle">Найдено карт: <strong>{{ cards|length }}</strong></p>
+  </header>
+  <main class="container">
+    <nav class="top-nav" aria-label="Навигация по разделам">
+      <a href="/" class="nav-link {% if active_page != 'decks' %}active{% endif %}">1. Каталог карт</a>
+      <a href="/decks" class="nav-link {% if active_page == 'decks' %}active{% endif %}">2. Генератор колод по картам</a>
+    </nav>
+    <form method="get" action="/" class="filters">
+      <div class="filter-group">
+        <label for="year">Год выхода</label>
+        <select id="year" name="year">
+          <option value="">Все годы</option>
+          {% for y in years %}
+            <option value="{{ y }}" {% if filters.year == y %}selected{% endif %}>{{ y }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="role">Тип / Класс</label>
+        <select id="role" name="role">
+          <option value="">Все</option>
+          <option value="evo" {% if filters.role == 'evo' %}selected{% endif %}>Эво (Evo)</option>
+          <option value="hero" {% if filters.role == 'hero' %}selected{% endif %}>Герои (Hero)</option>
+          <option value="wincon" {% if filters.role == 'wincon' %}selected{% endif %}>Винкон (Win Con)</option>
+          <option value="spell" {% if filters.role == 'spell' %}selected{% endif %}>Заклинания</option>
+          <option value="tower" {% if filters.role == 'tower' %}selected{% endif %}>Башни (Tower)</option>
+          <option value="other" {% if filters.role == 'other' %}selected{% endif %}>Остальные</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="rarity">Редкость</label>
+        <select id="rarity" name="rarity">
+          <option value="">Все</option>
+          <option value="Обычная" {% if filters.rarity == 'Обычная' %}selected{% endif %}>Обычная</option>
+          <option value="Редкая" {% if filters.rarity == 'Редкая' %}selected{% endif %}>Редкая</option>
+          <option value="Эпическая" {% if filters.rarity == 'Эпическая' %}selected{% endif %}>Эпическая</option>
+          <option value="Легендарная" {% if filters.rarity == 'Легендарная' %}selected{% endif %}>Легендарная</option>
+          <option value="Чемпион" {% if filters.rarity == 'Чемпион' %}selected{% endif %}>Чемпион</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="elixir">Эликсир</label>
+        <select id="elixir" name="elixir">
+          <option value="">Любой</option>
+          {% for el in elixirs %}
+            <option value="{{ el }}" {% if filters.elixir == el %}selected{% endif %}>{{ el }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="sort">Сортировка</label>
+        <select id="sort" name="sort">
+          <option value="popularity_desc" {% if filters.sort == 'popularity_desc' %}selected{% endif %}>Популярность: по убыванию</option>
+          <option value="popularity_asc" {% if filters.sort == 'popularity_asc' %}selected{% endif %}>Популярность: по возрастанию</option>
+          <option value="win_rate_desc" {% if filters.sort == 'win_rate_desc' %}selected{% endif %}>Победы: по убыванию</option>
+          <option value="win_rate_asc" {% if filters.sort == 'win_rate_asc' %}selected{% endif %}>Победы: по возрастанию</option>
+          <option value="elixir_asc" {% if filters.sort == 'elixir_asc' %}selected{% endif %}>Эликсир: по возрастанию</option>
+          <option value="elixir_desc" {% if filters.sort == 'elixir_desc' %}selected{% endif %}>Эликсир: по убыванию</option>
+          <option value="year_asc" {% if filters.sort == 'year_asc' %}selected{% endif %}>Год: по возрастанию</option>
+          <option value="year_desc" {% if filters.sort == 'year_desc' %}selected{% endif %}>Год: по убыванию</option>
+        </select>
+      </div>
+      <div class="filter-actions">
+        <button type="submit" class="btn">Применить</button>
+        <a href="/" class="btn btn-reset">Сбросить</a>
+      </div>
+    </form>
+    {% if cards %}
+      <section class="grid">
+        {% for card in cards %}
+          <article class="card">
+            <img src="{{ card.icon_url }}" alt="{{ card.name }}" class="card-icon" />
+            <h2 class="card-title">{{ card.name }}</h2>
+            <div class="stats">
+              <div><strong>Эликсир:</strong> {{ card.elixir_str }}</div>
+              <div><strong>Год:</strong> {{ card.year }}</div>
+              <div><strong>Редкость:</strong> {{ card.rarity }}</div>
+              <div><strong>Популярность:</strong> {{ card.popularity }}%</div>
+              <div><strong>Победа:</strong> {{ card.win_rate }}%</div>
+              <div>
+                <strong>Тип:</strong>
+                {% set labels = [] %}
+                {% for r in card.role_list %}
+                  {% if r == 'evo' %}{% set _ = labels.append('Эво') %}
+                  {% elif r == 'hero' %}{% set _ = labels.append('Герой') %}
+                  {% elif r == 'wincon' %}{% set _ = labels.append('Винкон') %}
+                  {% elif r == 'spell' %}{% set _ = labels.append('Заклинание') %}
+                  {% elif r == 'tower' %}{% set _ = labels.append('Башня') %}
+                  {% else %}{% set _ = labels.append('Остальное') %}{% endif %}
+                {% endfor %}
+                {{ labels|join(', ') }}
+              </div>
+            </div>
+          </article>
+        {% endfor %}
+      </section>
+    {% else %}
+      <div class="empty">По выбранным фильтрам карты не нашлись. Попробуй сбросить фильтры.</div>
+    {% endif %}
+  </main>
+</body>
+</html>

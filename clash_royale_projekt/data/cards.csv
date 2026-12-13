@@ -1,0 +1,193 @@
+rank,name,base_name,elixir,year,role,roles,rarity,rating,popularity,win_rate,cwr,slug
+1,Archer Queen Evolution,Archer Queen,5,2026,evo,"evo,hero",Чемпион,63,3.0,55.0,56.0,archer-queen-evolution
+2,Bandit,Bandit,3,2017,other,other,Легендарная,58,11.0,53.0,53.0,bandit
+3,Cannon Cart,Cannon Cart,5,2017,other,other,Эпическая,57,4.0,53.0,53.0,cannon-cart
+4,Zappies,Zappies,4,2017,other,other,Редкая,57,6.0,53.0,53.0,zappies
+5,Rascals,Rascals,5,2018,other,other,Обычная,57,5.0,53.0,53.0,rascals
+6,Battle Ram Evolution,Battle Ram,4,2024,evo,evo,Редкая,57,9.0,53.0,53.0,battle-ram-evolution
+7,Heal Spirit,Heal Spirit,1,2020,other,other,Редкая,56,6.0,53.0,53.0,heal-spirit
+8,Lumberjack Evolution,Lumberjack,4,2025,evo,evo,Легендарная,56,8.0,52.0,52.0,lumberjack-evolution
+9,Goblin Cage Evolution,Goblin Cage,4,2024,evo,evo,Редкая,55,2.0,53.0,53.0,goblin-cage-evolution
+10,Mortar Evolution,Mortar,4,2023,evo,evo,Обычная,55,4.0,52.0,52.0,mortar-evolution
+11,Zap Evolution,Zap,2,2024,evo,evo,Обычная,55,6.0,52.0,52.0,zap-evolution
+12,Mother Witch,Mother Witch,4,2020,other,other,Легендарная,55,9.0,52.0,52.0,mother-witch
+13,Giant Skeleton,Giant Skeleton,6,2016,other,other,Эпическая,55,8.0,52.0,52.0,giant-skeleton
+14,Royal Ghost,Royal Ghost,3,2017,other,other,Легендарная,55,4.0,52.0,52.0,royal-ghost
+15,Baby Dragon Evolution,Baby Dragon,4,2025,evo,evo,Эпическая,55,6.0,52.0,52.0,baby-dragon-evolution
+16,Royal Ghost Evolution,Royal Ghost,3,2025,evo,evo,Легендарная,55,5.0,52.0,52.0,royal-ghost-evolution
+17,Void,Void,3,2024,spell,spell,Эпическая,55,2.0,52.0,52.0,void
+18,Hero Bowler,Bowler,5,2026,hero,hero,Эпическая,55,8.0,52.0,52.0,hero-bowler
+19,Barbarian Barrel,Barbarian Barrel,2,2018,spell,spell,Эпическая,54,21.0,51.0,52.0,barbarian-barrel
+20,Furnace,Furnace,4,2016,other,other,Редкая,54,6.0,52.0,52.0,furnace
+21,Hero Electro Wizard,Electro Wizard,4,2026,hero,hero,Легендарная,54,9.0,52.0,52.0,hero-electro-wizard
+22,Royal Recruits Evolution,Royal Recruits,7,2023,evo,evo,Обычная,54,3.0,52.0,52.0,royal-recruits-evolution
+23,Flying Machine,Flying Machine,4,2017,other,other,Редкая,54,3.0,52.0,52.0,flying-machine
+24,Suspicious Bush,Suspicious Bush,2,2024,wincon,wincon,Редкая,54,2.0,52.0,52.0,suspicious-bush
+25,Bowler,Bowler,5,2016,other,other,Эпическая,53,3.0,52.0,52.0,bowler
+26,Skeleton King,Skeleton King,4,2021,hero,hero,Чемпион,53,3.0,52.0,52.0,skeleton-king
+27,Ram Rider,Ram Rider,5,2018,wincon,wincon,Легендарная,53,4.0,52.0,52.0,ram-rider
+28,Hero Goblins,Goblins,2,2026,hero,hero,Обычная,53,2.0,52.0,52.0,hero-goblins
+29,Goblin Cage,Goblin Cage,4,2019,other,other,Редкая,53,2.0,52.0,52.0,goblin-cage
+30,Hero Barbarian Barrel,Barbarian Barrel,2,2026,hero,hero,Эпическая,53,3.0,52.0,52.0,hero-barbarian-barrel
+31,Lava Hound,Lava Hound,7,2016,wincon,wincon,Легендарная,53,3.0,52.0,52.0,lava-hound
+32,P.E.K.K.A,P.E.K.K.A,7,2016,other,other,Эпическая,53,3.0,52.0,52.0,p-e-k-k-a
+33,Elixir Collector,Elixir Collector,6,2016,other,other,Редкая,53,3.0,52.0,52.0,elixir-collector
+34,Fisherman,Fisherman,3,2019,other,other,Легендарная,53,2.0,52.0,52.0,fisherman
+35,Skeleton Dragons,Skeleton Dragons,4,2020,other,other,Обычная,53,2.0,52.0,52.0,skeleton-dragons
+36,Barbarians,Barbarians,5,2016,other,other,Обычная,53,2.0,52.0,52.0,barbarians
+37,Giant,Giant,5,2016,wincon,wincon,Редкая,53,2.0,51.0,52.0,giant
+38,Hero Ice Wizard,Ice Wizard,3,2026,hero,hero,Легендарная,53,8.0,51.0,51.0,hero-ice-wizard
+39,Skeleton Barrel Evolution,Skeleton Barrel,3,2025,evo,evo,Обычная,52,7.0,51.0,51.0,skeleton-barrel-evolution
+40,Tornado,Tornado,3,2016,spell,spell,Эпическая,52,11.0,51.0,51.0,tornado
+41,Hero Mega Minion,Mega Minion,3,2026,hero,hero,Редкая,52,3.0,51.0,51.0,hero-mega-minion
+42,Dark Prince,Dark Prince,4,2016,other,other,Эпическая,52,3.0,51.0,51.0,dark-prince
+43,Night Witch,Night Witch,4,2017,other,other,Легендарная,52,5.0,51.0,51.0,night-witch
+44,Knight Evolution,Knight,3,2023,evo,evo,Обычная,52,4.0,51.0,51.0,knight-evolution
+45,Royal Hogs Evolution,Royal Hogs,5,2025,evo,evo,Редкая,52,6.0,51.0,51.0,royal-hogs-evolution
+46,Skeleton Army Evolution,Skeleton Army,3,2025,evo,evo,Эпическая,52,5.0,51.0,51.0,skeleton-army-evolution
+47,Golem,Golem,8,2016,wincon,wincon,Эпическая,52,6.0,51.0,51.0,golem
+48,Inferno Dragon Evolution,Inferno Dragon,4,2025,evo,evo,Легендарная,52,4.0,51.0,51.0,inferno-dragon-evolution
+49,Goblin Hut,Goblin Hut,5,2016,other,other,Редкая,52,6.0,51.0,51.0,goblin-hut
+50,Phoenix,Phoenix,4,2022,other,other,Легендарная,52,2.0,51.0,51.0,phoenix
+51,Goblinstein,Goblinstein,5,2024,hero,hero,Чемпион,52,1.0,51.0,51.0,goblinstein
+52,Giant Snowball Evolution,Giant Snowball,2,2024,evo,evo,Обычная,52,5.0,51.0,51.0,giant-snowball-evolution
+53,Electro Giant Evolution,Electro Giant,7,2026,evo,evo,Эпическая,52,3.0,51.0,51.0,electro-giant-evolution
+54,Hero Giant,Giant,5,2025,hero,hero,Редкая,52,3.0,51.0,51.0,hero-giant
+55,Lightning,Lightning,6,2016,spell,spell,Эпическая,51,10.0,51.0,51.0,lightning
+56,Elite Barbarians Evolution,Elite Barbarians,6,2026,evo,evo,Обычная,51,6.0,51.0,51.0,elite-barbarians-evolution
+57,Hero Balloon,Balloon,5,2026,hero,hero,Эпическая,51,4.0,51.0,51.0,hero-balloon
+58,P.E.K.K.A Evolution,P.E.K.K.A,7,2024,evo,evo,Эпическая,51,3.0,51.0,51.0,p-e-k-k-a-evolution
+59,Spirit Empress,Spirit Empress,3/6,2025,other,other,Легендарная,51,1.0,51.0,51.0,spirit-empress
+60,Goblin Giant Evolution,Goblin Giant,6,2024,evo,evo,Обычная,51,1.0,51.0,51.0,goblin-giant-evolution
+61,Minion Horde Evolution,Minion Horde,5,2026,evo,evo,Обычная,51,3.0,51.0,51.0,minion-horde-evolution
+62,Three Musketeers,Three Musketeers,9,2016,wincon,wincon,Редкая,51,1.0,51.0,51.0,three-musketeers
+63,Giant Evolution,Giant,5,2026,evo,evo,Редкая,51,1.0,51.0,51.0,giant-evolution
+64,Sparky,Sparky,6,2016,wincon,wincon,Легендарная,51,4.0,51.0,51.0,sparky
+65,Earthquake,Earthquake,3,2016,spell,spell,Редкая,51,5.0,50.0,51.0,earthquake
+66,Minion Giant,Minion Giant,6,2026,other,other,Редкая,51,3.0,51.0,51.0,minion-giant
+67,Tombstone,Tombstone,3,2016,other,other,Редкая,51,3.0,51.0,51.0,tombstone
+68,Goblin Demolisher,Goblin Demolisher,4,2024,other,other,Редкая,50,2.0,51.0,51.0,goblin-demolisher
+69,Berserker,Berserker,2,2025,other,other,Обычная,50,2.0,51.0,51.0,berserker
+70,Goblin Curse,Goblin Curse,2,2024,spell,spell,Эпическая,50,2.0,51.0,51.0,goblin-curse
+71,Graveyard,Graveyard,5,2016,wincon,wincon,Легендарная,50,6.0,50.0,50.0,graveyard
+72,Hunter,Hunter,4,2017,other,other,Эпическая,50,2.0,51.0,51.0,hunter
+73,Tower Princess,Tower Princess,0,2016,tower,tower,Обычная,50,94.0,50.0,52.0,tower-princess
+74,Vines,Vines,3,2025,spell,spell,Эпическая,50,3.0,50.0,50.0,vines
+75,Bats Evolution,Bats,2,2023,evo,evo,Обычная,50,4.0,50.0,50.0,bats-evolution
+76,Fireball,Fireball,4,2016,spell,spell,Редкая,50,21.0,50.0,50.0,fireball
+77,Bomb Tower,Bomb Tower,4,2016,other,other,Редкая,50,2.0,50.0,50.0,bomb-tower
+78,Royal Giant Evolution,Royal Giant,6,2023,evo,evo,Обычная,50,2.0,50.0,50.0,royal-giant-evolution
+79,Rage,Rage,2,2016,spell,spell,Эпическая,50,5.0,50.0,50.0,rage
+80,Skeletons,Skeletons,1,2016,other,other,Обычная,50,21.0,50.0,50.0,skeletons
+81,Electro Dragon Evolution,Electro Dragon,5,2024,evo,evo,Эпическая,50,3.0,50.0,50.0,electro-dragon-evolution
+82,Electro Spirit,Electro Spirit,1,2020,other,other,Обычная,50,10.0,50.0,50.0,electro-spirit
+83,Minions,Minions,3,2016,other,other,Обычная,49,5.0,50.0,50.0,minions
+84,Barbarians Evolution,Barbarians,5,2023,evo,evo,Обычная,49,1.0,50.0,50.0,barbarians-evolution
+85,Bomber,Bomber,2,2016,other,other,Обычная,49,3.0,50.0,50.0,bomber
+86,Goblin Gang,Goblin Gang,3,2017,other,other,Обычная,49,11.0,50.0,50.0,goblin-gang
+87,Arrows,Arrows,3,2016,spell,spell,Обычная,49,27.0,50.0,50.0,arrows
+88,Zap,Zap,2,2016,spell,spell,Обычная,49,13.0,50.0,50.0,zap
+89,Hero Dark Prince,Dark Prince,4,2026,hero,hero,Эпическая,49,2.0,50.0,50.0,hero-dark-prince
+90,Balloon,Balloon,5,2016,wincon,wincon,Эпическая,49,2.0,50.0,50.0,balloon
+91,Knight,Knight,3,2016,other,other,Обычная,49,5.0,50.0,50.0,knight
+92,Royal Hogs,Royal Hogs,5,2018,wincon,wincon,Редкая,49,1.0,50.0,50.0,royal-hogs
+93,Goblin Barrel Evolution,Goblin Barrel,3,2024,evo,evo,Эпическая,49,7.0,50.0,50.0,goblin-barrel-evolution
+94,Magic Archer,Magic Archer,4,2018,other,other,Легендарная,49,1.0,50.0,50.0,magic-archer
+95,Freeze,Freeze,4,2016,spell,spell,Эпическая,49,3.0,50.0,50.0,freeze
+96,Royal Delivery,Royal Delivery,3,2020,spell,spell,Обычная,49,4.0,50.0,50.0,royal-delivery
+97,Golden Knight,Golden Knight,4,2021,hero,hero,Чемпион,49,3.0,50.0,50.0,golden-knight
+98,Ice Golem,Ice Golem,2,2016,other,other,Редкая,49,3.0,50.0,50.0,ice-golem
+99,Cannon Evolution,Cannon,3,2024,evo,evo,Обычная,49,8.0,50.0,50.0,cannon-evolution
+100,Furnace Evolution,Furnace,4,2025,evo,evo,Редкая,49,5.0,50.0,50.0,furnace-evolution
+101,Mega Minion,Mega Minion,3,2016,other,other,Редкая,49,1.0,50.0,50.0,mega-minion
+102,Guards,Guards,3,2016,other,other,Эпическая,49,4.0,50.0,50.0,guards
+103,Electro Wizard,Electro Wizard,4,2016,other,other,Легендарная,48,5.0,50.0,50.0,electro-wizard
+104,Princess Evolution,Princess,3,2026,evo,evo,Легендарная,48,3.0,50.0,50.0,princess-evolution
+105,Prince,Prince,5,2016,other,other,Эпическая,48,3.0,50.0,50.0,prince
+106,Giant Snowball,Giant Snowball,2,2018,spell,spell,Обычная,48,2.0,50.0,50.0,giant-snowball
+107,Mighty Miner,Mighty Miner,4,2022,hero,hero,Чемпион,48,3.0,50.0,50.0,mighty-miner
+108,Wall Breakers Evolution,Wall Breakers,2,2024,evo,evo,Эпическая,48,3.0,50.0,50.0,wall-breakers-evolution
+109,Lumberjack,Lumberjack,4,2016,other,other,Легендарная,48,2.0,50.0,50.0,lumberjack
+110,Hunter Evolution,Hunter,4,2025,evo,evo,Эпическая,48,1.0,50.0,50.0,hunter-evolution
+111,Goblins,Goblins,2,2016,other,other,Обычная,48,1.0,50.0,50.0,goblins
+112,Ice Wizard,Ice Wizard,3,2016,other,other,Легендарная,48,1.0,50.0,50.0,ice-wizard
+113,Wall Breakers,Wall Breakers,2,2019,wincon,wincon,Эпическая,48,3.0,49.0,49.0,wall-breakers
+114,Royal Chef,Royal Chef,0,2024,tower,tower,Эпическая,48,2.0,49.0,49.0,royal-chef
+115,Monk,Monk,5,2022,hero,hero,Чемпион,48,2.0,49.0,49.0,monk
+116,Ice Spirit,Ice Spirit,1,2016,other,other,Обычная,47,13.0,49.0,49.0,ice-spirit
+117,Archers Evolution,Archers,3,2023,evo,evo,Обычная,47,3.0,49.0,49.0,archers-evolution
+118,Bomber Evolution,Bomber,2,2024,evo,evo,Обычная,47,1.0,50.0,50.0,bomber-evolution
+119,Poison,Poison,4,2016,spell,spell,Эпическая,47,9.0,49.0,49.0,poison
+120,Cannon,Cannon,3,2016,other,other,Обычная,47,8.0,49.0,49.0,cannon
+121,Hero Mini P.E.K.K.A,Mini P.E.K.K.A,4,2025,hero,hero,Редкая,47,7.0,49.0,49.0,hero-mini-p-e-k-k-a
+122,The Log,The Log,2,2016,spell,spell,Легендарная,47,25.0,49.0,49.0,the-log
+123,Wizard Evolution,Wizard,5,2024,evo,evo,Редкая,47,3.0,49.0,49.0,wizard-evolution
+124,Royal Recruits,Royal Recruits,7,2018,other,other,Обычная,47,1.0,49.0,49.0,royal-recruits
+125,Musketeer Evolution,Musketeer,4,2024,evo,evo,Редкая,47,4.0,49.0,49.0,musketeer-evolution
+126,Hero Berserker,Berserker,2,2026,hero,hero,Обычная,47,2.0,49.0,49.0,hero-berserker
+127,Archer Queen,Archer Queen,5,2021,hero,hero,Чемпион,47,4.0,49.0,49.0,archer-queen
+128,Executioner Evolution,Executioner,5,2025,evo,evo,Эпическая,47,3.0,49.0,49.0,executioner-evolution
+129,Hero Tombstone,Tombstone,3,2026,hero,hero,Редкая,47,2.0,49.0,49.0,hero-tombstone
+130,Mini P.E.K.K.A,Mini P.E.K.K.A,4,2016,other,other,Редкая,47,5.0,49.0,49.0,mini-p-e-k-k-a
+131,Princess,Princess,3,2016,wincon,wincon,Легендарная,47,6.0,49.0,49.0,princess
+132,X-Bow,X-Bow,6,2016,wincon,wincon,Эпическая,47,3.0,49.0,49.0,x-bow
+133,Skeletons Evolution,Skeletons,1,2023,evo,evo,Обычная,46,4.0,49.0,49.0,skeletons-evolution
+134,Fire Spirit,Fire Spirit,1,2016,other,other,Обычная,46,3.0,49.0,49.0,fire-spirit
+135,Battle Healer,Battle Healer,4,2019,other,other,Редкая,46,1.0,49.0,49.0,battle-healer
+136,Hero Knight,Knight,3,2025,hero,hero,Обычная,46,9.0,49.0,49.0,hero-knight
+137,Inferno Tower,Inferno Tower,5,2016,other,other,Редкая,46,5.0,49.0,49.0,inferno-tower
+138,Rocket,Rocket,6,2016,spell,spell,Редкая,46,5.0,49.0,49.0,rocket
+139,Spear Goblins,Spear Goblins,2,2016,other,other,Обычная,46,1.0,49.0,49.0,spear-goblins
+140,Goblin Drill Evolution,Goblin Drill,4,2024,evo,evo,Эпическая,46,3.0,49.0,49.0,goblin-drill-evolution
+141,Dart Goblin,Dart Goblin,3,2016,other,other,Редкая,46,8.0,49.0,48.0,dart-goblin
+142,Battle Ram,Battle Ram,4,2016,wincon,wincon,Редкая,45,1.0,49.0,49.0,battle-ram
+143,Barbarian King,Barbarian King,7,2026,hero,hero,Чемпион,45,3.0,48.0,48.0,barbarian-king
+144,Elixir Golem,Elixir Golem,3,2019,wincon,wincon,Редкая,45,3.0,48.0,48.0,elixir-golem
+145,Witch Evolution,Witch,5,2025,evo,evo,Эпическая,45,9.0,48.0,48.0,witch-evolution
+146,Hero Ice Golem,Ice Golem,2,2026,hero,hero,Редкая,45,1.0,48.0,48.0,hero-ice-golem
+147,Miner,Miner,3,2016,wincon,wincon,Легендарная,45,5.0,48.0,48.0,miner
+148,Tesla Evolution,Tesla,4,2024,evo,evo,Обычная,45,6.0,48.0,48.0,tesla-evolution
+149,Baby Dragon,Baby Dragon,4,2016,other,other,Эпическая,44,2.0,48.0,48.0,baby-dragon
+150,Little Prince,Little Prince,3,2023,hero,hero,Чемпион,44,1.0,48.0,48.0,little-prince
+151,Hero Musketeer,Musketeer,4,2025,hero,hero,Редкая,44,3.0,48.0,48.0,hero-musketeer
+152,Mega Knight Evolution,Mega Knight,7,2024,evo,evo,Легендарная,44,8.0,48.0,48.0,mega-knight-evolution
+153,Hog Rider,Hog Rider,4,2016,wincon,wincon,Редкая,43,14.0,48.0,47.0,hog-rider
+154,Mega Knight,Mega Knight,7,2017,other,other,Легендарная,43,2.0,48.0,48.0,mega-knight
+155,Executioner,Executioner,5,2017,other,other,Эпическая,43,1.0,48.0,48.0,executioner
+156,Dart Goblin Evolution,Dart Goblin,3,2025,evo,evo,Редкая,43,2.0,48.0,47.0,dart-goblin-evolution
+157,Ronin,Ronin,4,2026,other,other,Легендарная,42,5.0,47.0,47.0,ronin
+158,Hero Magic Archer,Magic Archer,4,2026,hero,hero,Легендарная,42,1.0,47.0,47.0,hero-magic-archer
+159,Inferno Dragon,Inferno Dragon,4,2016,other,other,Легендарная,42,1.0,47.0,47.0,inferno-dragon
+160,Cannoneer,Cannoneer,0,2024,tower,tower,Эпическая,42,1.0,48.0,48.0,cannoneer
+161,Bats,Bats,2,2017,other,other,Обычная,42,5.0,47.0,47.0,bats
+162,Boss Bandit,Boss Bandit,6,2025,hero,hero,Чемпион,42,1.0,47.0,47.0,boss-bandit
+163,Hero Valkyrie,Valkyrie,4,2026,hero,hero,Редкая,42,11.0,47.0,47.0,hero-valkyrie
+164,Firecracker Evolution,Firecracker,3,2023,evo,evo,Обычная,42,7.0,47.0,47.0,firecracker-evolution
+165,Goblin Machine,Goblin Machine,5,2024,other,other,Легендарная,42,0.0,48.0,48.0,goblin-machine
+166,Skeleton Army,Skeleton Army,3,2016,other,other,Эпическая,42,4.0,47.0,47.0,skeleton-army
+167,Dagger Duchess,Dagger Duchess,0,2024,tower,tower,Легендарная,41,3.0,47.0,47.0,dagger-duchess
+168,Valkyrie Evolution,Valkyrie,4,2024,evo,evo,Редкая,41,3.0,47.0,47.0,valkyrie-evolution
+169,Musketeer,Musketeer,4,2016,other,other,Редкая,40,1.0,47.0,47.0,musketeer
+170,Clone,Clone,3,2016,spell,spell,Эпическая,40,1.0,47.0,47.0,clone
+171,Goblin Barrel,Goblin Barrel,3,2016,other,other,Эпическая,40,5.0,46.0,46.0,goblin-barrel
+172,Archers,Archers,3,2016,other,other,Обычная,40,1.0,47.0,46.0,archers
+173,Electro Giant,Electro Giant,7,2020,wincon,wincon,Эпическая,40,1.0,47.0,47.0,electro-giant
+174,Mortar,Mortar,4,2016,wincon,wincon,Обычная,39,0.0,47.0,47.0,mortar
+175,Tesla,Tesla,4,2016,other,other,Обычная,39,4.0,46.0,46.0,tesla
+176,Hero Wizard,Wizard,5,2026,hero,hero,Редкая,39,3.0,46.0,46.0,hero-wizard
+177,Rune Giant,Rune Giant,4,2025,other,other,Эпическая,39,0.0,46.0,46.0,rune-giant
+178,Ice Spirit Evolution,Ice Spirit,1,2023,evo,evo,Обычная,38,0.0,46.0,46.0,ice-spirit-evolution
+179,Skeleton Barrel,Skeleton Barrel,3,2017,wincon,wincon,Обычная,38,2.0,46.0,46.0,skeleton-barrel
+180,Valkyrie,Valkyrie,4,2016,other,other,Редкая,38,2.0,45.0,45.0,valkyrie
+181,Royal Giant,Royal Giant,6,2016,wincon,wincon,Обычная,37,0.0,46.0,46.0,royal-giant
+182,Elite Barbarians,Elite Barbarians,6,2016,other,other,Обычная,37,1.0,45.0,45.0,elite-barbarians
+183,Firecracker,Firecracker,3,2020,other,other,Обычная,37,3.0,45.0,45.0,firecracker
+184,Barbarian Hut,Barbarian Hut,6,2016,other,other,Редкая,36,0.0,46.0,46.0,barbarian-hut
+185,Minion Horde,Minion Horde,5,2016,other,other,Обычная,36,1.0,45.0,45.0,minion-horde
+186,Goblin Drill,Goblin Drill,4,2021,wincon,wincon,Эпическая,33,1.0,44.0,44.0,goblin-drill
+187,Electro Dragon,Electro Dragon,5,2018,other,other,Эпическая,33,0.0,44.0,44.0,electro-dragon
+188,Wizard,Wizard,5,2016,other,other,Редкая,32,1.0,43.0,43.0,wizard
+189,Mirror,Mirror,0.5,2016,spell,spell,Эпическая,32,1.0,43.0,43.0,mirror
+190,Witch,Witch,5,2016,other,other,Эпическая,32,1.0,43.0,43.0,witch
+191,Mirror Evolution,Mirror,0.5,2026,evo,evo,Эпическая,30,1.0,42.0,42.0,mirror-evolution
+192,Goblin Giant,Goblin Giant,6,2018,wincon,wincon,Обычная,30,0.0,43.0,43.0,goblin-giant
