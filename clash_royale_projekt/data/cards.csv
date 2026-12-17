@@ -15,7 +15,7 @@ rank,name,base_name,elixir,year,role,roles,rarity,rating,popularity,win_rate,cwr
 14,Royal Ghost,Royal Ghost,3,2017,other,other,Легендарная,55,4.0,52.0,52.0,royal-ghost
 15,Baby Dragon Evolution,Baby Dragon,4,2025,evo,evo,Эпическая,55,6.0,52.0,52.0,baby-dragon-evolution
 16,Royal Ghost Evolution,Royal Ghost,3,2025,evo,evo,Легендарная,55,5.0,52.0,52.0,royal-ghost-evolution
-17,Void,Void,3,2024,spell,spell,Эпическая,55,2.0,52.0,52.0,void
+17,Void,Void,5,2024,spell,spell,Эпическая,55,2.0,52.0,52.0,void
 18,Hero Bowler,Bowler,5,2026,hero,hero,Эпическая,55,8.0,52.0,52.0,hero-bowler
 19,Barbarian Barrel,Barbarian Barrel,2,2018,spell,spell,Эпическая,54,21.0,51.0,52.0,barbarian-barrel
 20,Furnace,Furnace,4,2016,other,other,Редкая,54,6.0,52.0,52.0,furnace
@@ -64,7 +64,7 @@ rank,name,base_name,elixir,year,role,roles,rarity,rating,popularity,win_rate,cwr
 63,Giant Evolution,Giant,5,2026,evo,evo,Редкая,51,1.0,51.0,51.0,giant-evolution
 64,Sparky,Sparky,6,2016,wincon,wincon,Легендарная,51,4.0,51.0,51.0,sparky
 65,Earthquake,Earthquake,3,2016,spell,spell,Редкая,51,5.0,50.0,51.0,earthquake
-66,Minion Giant,Minion Giant,6,2026,other,other,Редкая,51,3.0,51.0,51.0,minion-giant
+66,Minion Giant,Minion Giant,4,2026,other,other,Редкая,51,3.0,51.0,51.0,minion-giant
 67,Tombstone,Tombstone,3,2016,other,other,Редкая,51,3.0,51.0,51.0,tombstone
 68,Goblin Demolisher,Goblin Demolisher,4,2024,other,other,Редкая,50,2.0,51.0,51.0,goblin-demolisher
 69,Berserker,Berserker,2,2025,other,other,Обычная,50,2.0,51.0,51.0,berserker
@@ -155,7 +155,7 @@ rank,name,base_name,elixir,year,role,roles,rarity,rating,popularity,win_rate,cwr
 154,Mega Knight,Mega Knight,7,2017,other,other,Легендарная,43,2.0,48.0,48.0,mega-knight
 155,Executioner,Executioner,5,2017,other,other,Эпическая,43,1.0,48.0,48.0,executioner
 156,Dart Goblin Evolution,Dart Goblin,3,2025,evo,evo,Редкая,43,2.0,48.0,47.0,dart-goblin-evolution
-157,Ronin,Ronin,4,2026,other,other,Легендарная,42,5.0,47.0,47.0,ronin
+157,Ronin,Ronin,5,2026,other,other,Легендарная,42,5.0,47.0,47.0,ronin
 158,Hero Magic Archer,Magic Archer,4,2026,hero,hero,Легендарная,42,1.0,47.0,47.0,hero-magic-archer
 159,Inferno Dragon,Inferno Dragon,4,2016,other,other,Легендарная,42,1.0,47.0,47.0,inferno-dragon
 160,Cannoneer,Cannoneer,0,2024,tower,tower,Эпическая,42,1.0,48.0,48.0,cannoneer

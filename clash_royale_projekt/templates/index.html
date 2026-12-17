@@ -6,31 +6,221 @@
   <title>Clash Royale — Каталог карт</title>
   <link rel="stylesheet" href="/static/css/style.css" />
   <style>
+    :root {
+      --bg: #1c1229;
+      --panel: #251838;
+      --panel-2: #2e1e45;
+      --card-bg: #140c20;
+      --gold: #d4af37;
+      --gold-bright: #fbbf24;
+      --text: #f8fafc;
+      --muted: #ddd3ee;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at top, #2a1942 0%, var(--bg) 65%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    .topbar {
+      background: var(--panel);
+      color: var(--text);
+      padding: 20px 24px;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.45);
+    }
+
+    .topbar h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      color: var(--text);
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+
     .top-nav {
       display: flex;
+      align-items: center;
       gap: 10px;
       margin-bottom: 16px;
       flex-wrap: wrap;
     }
-    .top-nav .nav-link {
+
+    .top-nav .nav-btn {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       padding: 10px 16px;
       border-radius: 10px;
       text-decoration: none;
       font-weight: 600;
-      border: 1px solid rgba(148, 163, 184, 0.35);
-      background: rgba(30, 41, 59, 0.75);
-      color: inherit;
+      line-height: 1.2;
+      white-space: nowrap;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      background: var(--panel);
+      color: var(--text);
       transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
     }
-    .top-nav .nav-link:hover {
-      border-color: #38bdf8;
+
+    .top-nav .nav-btn:hover {
+      border-color: var(--gold-bright);
+      background: var(--panel-2);
     }
-    .top-nav .nav-link.active {
-      background: #38bdf8;
-      border-color: #38bdf8;
-      color: #06121e;
+
+    .top-nav .nav-btn.active {
+      background: linear-gradient(135deg, #d4af37, #f59e0b);
+      border-color: var(--gold-bright);
+      color: #160c24;
+      font-weight: 700;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: end;
+      background: var(--panel);
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+      margin-bottom: 24px;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-direction: column;
+      min-width: 140px;
+      gap: 6px;
+    }
+
+    .filter-group label {
+      font-size: 13px;
+      font-weight: bold;
+      color: var(--muted);
+    }
+
+    .filter-group select,
+    .filter-group input {
+      padding: 8px 10px;
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      border-radius: 8px;
+      background: var(--card-bg);
+      color: var(--text);
+      font-size: 14px;
+    }
+
+    .filter-group select:focus,
+    .filter-group input:focus {
+      outline: none;
+      border-color: var(--gold-bright);
+    }
+
+    .filter-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn {
+      padding: 9px 14px;
+      border: 1px solid var(--gold-bright);
+      border-radius: 8px;
+      background: linear-gradient(135deg, #d4af37, #f59e0b);
+      color: #160c24;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      filter: brightness(1.06);
+    }
+
+    .btn-reset {
+      background: var(--card-bg);
+      color: var(--text);
+      border-color: rgba(212, 175, 55, 0.45);
+      font-weight: 600;
+    }
+
+    .btn-reset:hover {
+      border-color: var(--gold-bright);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      color: var(--text);
+      border: 1.5px solid var(--gold);
+      border-radius: 14px;
+      padding: 14px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35), inset 0 0 0 1px rgba(251, 191, 36, 0.12);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      transition: 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold-bright);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45), 0 0 14px rgba(251, 191, 36, 0.25);
+    }
+
+    .card-icon {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+
+    .card-title {
+      margin: 0 0 10px;
+      font-size: 16px;
+      color: var(--text);
+    }
+
+    .stats {
+      width: 100%;
+      font-size: 13px;
+      color: var(--text);
+      text-align: left;
+      display: grid;
+      gap: 4px;
+      border-top: 1px solid rgba(212, 175, 55, 0.3);
+      padding-top: 10px;
+    }
+
+    .stats strong {
+      color: var(--gold-bright);
+    }
+
+    .empty {
+      background: var(--card-bg);
+      border: 1.5px solid rgba(212, 175, 55, 0.45);
+      padding: 28px;
+      border-radius: 12px;
+      text-align: center;
+      color: var(--muted);
     }
   </style>
 </head>
@@ -39,21 +229,25 @@
     <h1>Каталог карт Clash Royale</h1>
     <p class="subtitle">Найдено карт: <strong>{{ cards|length }}</strong></p>
   </header>
+
   <main class="container">
-    <nav class="top-nav" aria-label="Навигация по разделам">
-      <a href="/" class="nav-link {% if active_page != 'decks' %}active{% endif %}">1. Каталог карт</a>
-      <a href="/decks" class="nav-link {% if active_page == 'decks' %}active{% endif %}">2. Генератор колод по картам</a>
+    <nav class="top-nav">
+      <a href="/" class="nav-btn {% if active_page == 'catalog' %}active{% endif %}">1. Каталог карт</a>
+      <a href="/decks" class="nav-btn {% if active_page == 'decks' %}active{% endif %}">2. Каталог колод</a>
+      <a href="/builder" class="nav-btn {% if active_page == 'builder' %}active{% endif %}">3. Генератор колод</a>
     </nav>
+
     <form method="get" action="/" class="filters">
       <div class="filter-group">
         <label for="year">Год выхода</label>
         <select id="year" name="year">
           <option value="">Все годы</option>
-          {% for y in years %}
-            <option value="{{ y }}" {% if filters.year == y %}selected{% endif %}>{{ y }}</option>
+          {% for release_year in years %}
+            <option value="{{ release_year }}" {% if filters.year == release_year %}selected{% endif %}>{{ release_year }}</option>
           {% endfor %}
         </select>
       </div>
+
       <div class="filter-group">
         <label for="role">Тип / Класс</label>
         <select id="role" name="role">
@@ -66,6 +260,7 @@
           <option value="other" {% if filters.role == 'other' %}selected{% endif %}>Остальные</option>
         </select>
       </div>
+
       <div class="filter-group">
         <label for="rarity">Редкость</label>
         <select id="rarity" name="rarity">
@@ -77,15 +272,17 @@
           <option value="Чемпион" {% if filters.rarity == 'Чемпион' %}selected{% endif %}>Чемпион</option>
         </select>
       </div>
+
       <div class="filter-group">
         <label for="elixir">Эликсир</label>
         <select id="elixir" name="elixir">
           <option value="">Любой</option>
-          {% for el in elixirs %}
-            <option value="{{ el }}" {% if filters.elixir == el %}selected{% endif %}>{{ el }}</option>
+          {% for elixir_cost in elixirs %}
+            <option value="{{ elixir_cost }}" {% if filters.elixir == elixir_cost %}selected{% endif %}>{{ elixir_cost }}</option>
           {% endfor %}
         </select>
       </div>
+
       <div class="filter-group">
         <label for="sort">Сортировка</label>
         <select id="sort" name="sort">
@@ -99,11 +296,13 @@
           <option value="year_desc" {% if filters.sort == 'year_desc' %}selected{% endif %}>Год: по убыванию</option>
         </select>
       </div>
+
       <div class="filter-actions">
         <button type="submit" class="btn">Применить</button>
         <a href="/" class="btn btn-reset">Сбросить</a>
       </div>
     </form>
+
     {% if cards %}
       <section class="grid">
         {% for card in cards %}
@@ -118,16 +317,16 @@
               <div><strong>Победа:</strong> {{ card.win_rate }}%</div>
               <div>
                 <strong>Тип:</strong>
-                {% set labels = [] %}
-                {% for r in card.role_list %}
-                  {% if r == 'evo' %}{% set _ = labels.append('Эво') %}
-                  {% elif r == 'hero' %}{% set _ = labels.append('Герой') %}
-                  {% elif r == 'wincon' %}{% set _ = labels.append('Винкон') %}
-                  {% elif r == 'spell' %}{% set _ = labels.append('Заклинание') %}
-                  {% elif r == 'tower' %}{% set _ = labels.append('Башня') %}
-                  {% else %}{% set _ = labels.append('Остальное') %}{% endif %}
+                {% set role_labels = [] %}
+                {% for role_code in card.role_list %}
+                  {% if role_code == 'evo' %}{% set _ = role_labels.append('Эво') %}
+                  {% elif role_code == 'hero' %}{% set _ = role_labels.append('Герой') %}
+                  {% elif role_code == 'wincon' %}{% set _ = role_labels.append('Винкон') %}
+                  {% elif role_code == 'spell' %}{% set _ = role_labels.append('Заклинание') %}
+                  {% elif role_code == 'tower' %}{% set _ = role_labels.append('Башня') %}
+                  {% else %}{% set _ = role_labels.append('Остальное') %}{% endif %}
                 {% endfor %}
-                {{ labels|join(', ') }}
+                {{ role_labels|join(', ') }}
               </div>
             </div>
           </article>

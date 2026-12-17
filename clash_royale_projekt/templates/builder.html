@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Генератор колод — Clash Royale</title>
+  <style>
+    :root {
+      --bg: #1c1229;
+      --card-bg: #140c20;
+      --card-bg-2: #251838;
+      --border: #d4af37;
+      --text: #ffffff;
+      --muted: #ddd3ee;
+      --accent: #fbbf24;
+      --accent-2: #22c55e;
+      --warn: #fbbf24;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top, #2a1942 0%, var(--bg) 65%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 20px 24px 36px;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .top-nav {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--card-bg-2);
+      color: var(--text);
+      text-decoration: none;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      font-weight: 600;
+      line-height: 1.2;
+      white-space: nowrap;
+      transition: 0.15s ease;
+    }
+
+    .nav-btn:hover {
+      border-color: var(--accent);
+      background: #2e1e45;
+    }
+
+    .nav-btn.active {
+      background: linear-gradient(135deg, #d4af37, #f59e0b);
+      color: #160c24;
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+
+    .builder-topbar {
+      background: var(--card-bg-2);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .stats-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .stat-pill {
+      background: var(--card-bg);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-size: 14px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .stat-pill strong {
+      color: var(--accent);
+      font-size: 16px;
+    }
+
+    .stat-pill.win strong {
+      color: #4ade80;
+    }
+
+    .actions-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .elixir-limit-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--card-bg);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      border-radius: 10px;
+      padding: 6px 12px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .elixir-limit-box select {
+      background: var(--card-bg-2);
+      color: var(--text);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      border-radius: 7px;
+      padding: 5px 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .elixir-limit-box select:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .btn-gen {
+      background: var(--accent-2);
+      color: #052e16;
+      border: none;
+      border-radius: 10px;
+      padding: 11px 18px;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .btn-gen:hover {
+      filter: brightness(1.06);
+    }
+
+    .btn-ghost {
+      background: var(--card-bg);
+      color: var(--text);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 10px;
+      padding: 11px 15px;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--accent);
+    }
+
+    .builder-main {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 290px;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .slots-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      min-height: 440px;
+    }
+
+    .slot-card {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 12px;
+      min-height: 205px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      position: relative;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35), inset 0 0 0 1px rgba(251, 191, 36, 0.12);
+      transition: 0.15s ease;
+    }
+
+    .slot-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45), 0 0 14px rgba(251, 191, 36, 0.25);
+    }
+
+    .slot-card.empty {
+      border-style: dashed;
+      border-color: rgba(212, 175, 55, 0.65);
+      background: #190f28;
+    }
+
+    .slot-card.special-slot {
+      border-color: var(--accent);
+    }
+
+    .slot-tag {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--muted);
+      align-self: flex-start;
+    }
+
+    .slot-tag.evo {
+      background: rgba(168, 85, 247, 0.28);
+      color: #f3e8ff;
+      border: 1px solid rgba(216, 180, 254, 0.4);
+    }
+
+    .slot-tag.hero {
+      background: rgba(251, 191, 36, 0.22);
+      color: var(--accent);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+    }
+
+    .slot-clear {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      background: var(--card-bg-2);
+      color: var(--text);
+      font-size: 13px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .slot-clear:hover {
+      color: #fca5a5;
+      border-color: #f87171;
+    }
+
+    .slot-icon {
+      width: 82px;
+      height: 82px;
+      object-fit: contain;
+      margin: 6px 0;
+    }
+
+    .slot-plus {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      border: 1px dashed rgba(212, 175, 55, 0.65);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      color: var(--accent);
+      margin: auto;
+    }
+
+    .slot-name {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      text-align: center;
+      line-height: 1.25;
+      word-break: break-word;
+    }
+
+    .slot-el {
+      font-size: 12px;
+      color: var(--accent);
+      margin-top: 4px;
+      font-weight: 700;
+    }
+
+    .tower-panel {
+      background: var(--card-bg-2);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .tower-box {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 14px;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.15s ease;
+    }
+
+    .tower-box:hover {
+      border-color: var(--accent);
+    }
+
+    .tower-box img {
+      width: 92px;
+      height: 92px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto 10px;
+    }
+
+    .tower-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .tower-hint {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .rules-note {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+      border-top: 1px solid rgba(212, 175, 55, 0.3);
+      padding-top: 12px;
+    }
+
+    .status-msg {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--warn);
+      min-height: 18px;
+    }
+
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(14, 7, 24, 0.82);
+      z-index: 50;
+      padding: 24px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-window {
+      width: 100%;
+      max-width: 860px;
+      max-height: 85vh;
+      background: var(--card-bg-2);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .modal-head {
+      padding: 14px 18px;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .modal-search {
+      flex: 1;
+      min-width: 200px;
+      background: var(--card-bg);
+      color: var(--text);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 14px;
+    }
+
+    .modal-filters {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .filter-chip {
+      background: var(--card-bg);
+      color: var(--muted);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter-chip.active {
+      background: linear-gradient(135deg, #d4af37, #f59e0b);
+      color: #160c24;
+      border-color: var(--accent);
+    }
+
+    .modal-close {
+      background: var(--card-bg);
+      color: var(--text);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 8px;
+      padding: 9px 14px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .modal-grid {
+      padding: 16px;
+      overflow-y: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 12px;
+    }
+
+    .pick-card {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 8px;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.12s ease;
+    }
+
+    .pick-card:hover:not(.disabled) {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .pick-card.disabled {
+      opacity: 0.35;
+      border-color: rgba(212, 175, 55, 0.25);
+      cursor: not-allowed;
+    }
+
+    .pick-card img {
+      width: 58px;
+      height: 58px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto 6px;
+    }
+
+    .pick-name {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.25;
+      word-break: break-word;
+    }
+
+    .pick-kind {
+      font-size: 10px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .pick-el {
+      font-size: 11px;
+      color: var(--accent);
+      font-weight: 700;
+      margin-top: 3px;
+    }
+
+    @media (max-width: 980px) {
+      .builder-main {
+        grid-template-columns: 1fr;
+      }
+
+      .slots-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="top-nav">
+      <a href="/" class="nav-btn {% if active_page == 'catalog' %}active{% endif %}">1. Каталог карт</a>
+      <a href="/decks" class="nav-btn {% if active_page == 'decks' %}active{% endif %}">2. Каталог колод</a>
+      <a href="/builder" class="nav-btn {% if active_page == 'builder' %}active{% endif %}">3. Генератор колод</a>
+    </nav>
+
+    <div class="builder-topbar">
+      <div class="stats-group">
+        <div id="avgElixirPill" class="stat-pill win">Средний эликсир: <strong id="avgElixirVal">0.0</strong></div>
+        <div class="stat-pill">Карт: <strong id="filledCountVal">0 / 8</strong></div>
+        <div class="stat-pill">Заклинаний: <strong id="spellsCountVal">0</strong></div>
+        <div class="stat-pill">Винконов: <strong id="winconsCountVal">0</strong></div>
+      </div>
+
+      <div class="actions-group">
+        <label class="elixir-limit-box" for="maxAvgElixir">
+          <span>Ср. эликсир около:</span>
+          <select id="maxAvgElixir">
+            <option value="">Любой</option>
+            <option value="2.6">2.6</option>
+            <option value="2.8">2.8</option>
+            <option value="3.0">3.0</option>
+            <option value="3.2">3.2</option>
+            <option value="3.5">3.5</option>
+            <option value="3.8">3.8</option>
+            <option value="4.0">4.0</option>
+            <option value="4.3">4.3</option>
+            <option value="4.6">4.6</option>
+          </select>
+        </label>
+        <button id="generateBtn" type="button" class="btn-gen">Сгенерировать колоду</button>
+        <button id="clearBtn" type="button" class="btn-ghost">Очистить</button>
+      </div>
+    </div>
+
+    <div class="builder-main">
+      <div id="slotsGrid" class="slots-grid"></div>
+      <aside class="tower-panel">
+        <div>
+          <div style="font-size: 13px; color: var(--muted); margin-bottom: 10px;">Башня короля / принцессы</div>
+          <div id="towerBox" class="tower-box">
+            <img id="towerIcon" src="{{ default_tower.icon_url }}" alt="{{ default_tower.name }}" />
+            <div id="towerName" class="tower-title">{{ default_tower.name }}</div>
+            <div class="tower-hint">Нажми, чтобы сменить башню</div>
+          </div>
+        </div>
+        <div class="rules-note">
+          • Слот 1: Эволюции<br/>
+          • Слот 2: Эво/Герои<br/>
+          • Слот 3: Герои<br/>
+          • Слоты 4–8: Обычные<br/>
+          • При Эво Королеве + ещё 1 особой карте свободный слот из 1–3 становится обычным<br/>
+          • Максимум 1 чемпион на колоду
+        </div>
+      </aside>
+    </div>
+
+    <div id="statusMsg" class="status-msg"></div>
+  </div>
+
+  <div id="pickerModal" class="modal-backdrop">
+    <div class="modal-window">
+      <div class="modal-head">
+        <input id="modalSearch" type="text" class="modal-search" placeholder="Поиск карты по названию..." />
+        <div id="modalFilters" class="modal-filters">
+          <button type="button" class="filter-chip active" data-kind="all">Все</button>
+          <button type="button" class="filter-chip" data-kind="normal">Обычные</button>
+          <button type="button" class="filter-chip" data-kind="evo">Эво</button>
+          <button type="button" class="filter-chip" data-kind="hero">Герои / Чемпионы</button>
+        </div>
+        <button id="modalClose" type="button" class="modal-close">Закрыть</button>
+      </div>
+      <div id="modalGrid" class="modal-grid"></div>
+    </div>
+  </div>
+
+  <script id="deckCardsData" type="application/json">{{ deck_cards | tojson }}</script>
+  <script id="towerCardsData" type="application/json">{{ tower_cards | tojson }}</script>
+  <script id="defaultTowerData" type="application/json">{{ default_tower | tojson }}</script>
+
+  <script>
+    const DECK_CARDS = JSON.parse(document.getElementById("deckCardsData").textContent || "[]");
+    const TOWER_CARDS = JSON.parse(document.getElementById("towerCardsData").textContent || "[]");
+    let selectedTower = JSON.parse(document.getElementById("defaultTowerData").textContent || "{}");
+
+    const slots = Array(8).fill(null);
+    const slotCustomIcons = Array(8).fill(null);
+    let queenPlacedAtFilledCount = null;
+    let downgradedSpecialSlot = null;
+    let activeTarget = null;
+    let activeKindFilter = "all";
+
+    const slotsGrid = document.getElementById("slotsGrid");
+    const towerBox = document.getElementById("towerBox");
+    const towerIcon = document.getElementById("towerIcon");
+    const towerName = document.getElementById("towerName");
+    const avgElixirPill = document.getElementById("avgElixirPill");
+    const avgElixirVal = document.getElementById("avgElixirVal");
+    const filledCountVal = document.getElementById("filledCountVal");
+    const spellsCountVal = document.getElementById("spellsCountVal");
+    const winconsCountVal = document.getElementById("winconsCountVal");
+    const maxAvgElixirSelect = document.getElementById("maxAvgElixir");
+    const statusMsg = document.getElementById("statusMsg");
+    const pickerModal = document.getElementById("pickerModal");
+    const modalSearch = document.getElementById("modalSearch");
+    const modalFilters = document.getElementById("modalFilters");
+    const modalGrid = document.getElementById("modalGrid");
+    const modalClose = document.getElementById("modalClose");
+    const generateBtn = document.getElementById("generateBtn");
+    const clearBtn = document.getElementById("clearBtn");
+
+    const variantByBase = {};
+    DECK_CARDS.forEach(c => {
+      const b = String(c.base_name || c.name || "").toLowerCase();
+      if (!variantByBase[b]) {
+        variantByBase[b] = { evoIcon: null, heroIcon: null, normalIcon: null };
+      }
+      const roles = Array.isArray(c.role_list) ? c.role_list : [];
+      const rar = String(c.rarity || "").toLowerCase();
+      if (roles.includes("evo") || String(c.name || "").toLowerCase().includes("evolution")) {
+        variantByBase[b].evoIcon = c.icon_url;
+      }
+      if (roles.includes("hero") || String(c.name || "").toLowerCase().startsWith("hero ") || rar === "чемпион" || rar === "champion") {
+        variantByBase[b].heroIcon = c.icon_url;
+      }
+      if (!roles.includes("evo") && !roles.includes("hero") && rar !== "чемпион" && rar !== "champion") {
+        variantByBase[b].normalIcon = c.icon_url;
+      }
+    });
+
+    function getCardVariants(card) {
+      const b = String(card.base_name || card.name || "").toLowerCase();
+      return variantByBase[b] || { evoIcon: null, heroIcon: null, normalIcon: card.icon_url };
+    }
+
+    function hasRole(card, role) {
+      return Array.isArray(card.role_list) && card.role_list.includes(role);
+    }
+
+    function isEvoCard(card) {
+      return hasRole(card, "evo") || String(card.name || "").toLowerCase().includes("evolution");
+    }
+
+    function isChampionCard(card) {
+      const rar = String(card.rarity || "").toLowerCase();
+      return rar === "чемпион" || rar === "champion" || hasRole(card, "champion");
+    }
+
+    function isHeroOrChampionCard(card) {
+      const rar = String(card.rarity || "").toLowerCase();
+      return hasRole(card, "hero") || String(card.name || "").toLowerCase().startsWith("hero ") || rar === "чемпион" || rar === "champion" || hasRole(card, "champion");
+    }
+
+    function isEvoQueenCard(card) {
+      if (!card) return false;
+      return String(card.name || "").toLowerCase().includes("archer queen") && isEvoCard(card);
+    }
+
+    function isSpecialCard(card) {
+      if (!card) return false;
+      return isEvoCard(card) || isHeroOrChampionCard(card);
+    }
+
+    function isPlainNormalCard(card) {
+      return !isEvoCard(card) && !isHeroOrChampionCard(card);
+    }
+
+    function getCardKind(card) {
+      if (isEvoCard(card)) return "evo";
+      if (isHeroOrChampionCard(card)) return "hero";
+      return "normal";
+    }
+
+    function getCardKindLabel(card) {
+      const kind = getCardKind(card);
+      if (kind === "evo") return "Эво";
+      if (kind === "hero") return isChampionCard(card) ? "Чемпион" : "Герой";
+      return "Обычная";
+    }
+
+    function getQueenDowngradedSlot(arr) {
+      const hasQueen = arr.some(c => c && isEvoQueenCard(c));
+      if (!hasQueen) return null;
+
+      const otherSpecialCount = arr.filter(c => c && !isEvoQueenCard(c) && isSpecialCard(c)).length;
+      if (otherSpecialCount < 1) return null;
+
+      const emptySpecialSlots = [0, 1, 2].filter(i => !arr[i]);
+      if (!emptySpecialSlots.length) return null;
+
+      return emptySpecialSlots.includes(2) ? 2 : emptySpecialSlots[0];
+    }
+
+    function syncQueenDowngradeManual(arr) {
+      downgradedSpecialSlot = getQueenDowngradedSlot(arr);
+      queenPlacedAtFilledCount = downgradedSpecialSlot !== null ? arr.filter(Boolean).length : null;
+    }
+
+    function isDowngradedSlot(slotIdx, arr = slots) {
+      const computed = getQueenDowngradedSlot(arr);
+      if (computed !== null) return computed === slotIdx && !arr[slotIdx];
+      return downgradedSpecialSlot === slotIdx && !arr[slotIdx];
+    }
+
+    function resolveSpecialIcon(card, slotIdx, isGenerated = false, forceNormal = false) {
+      if (!card) return null;
+      const v = getCardVariants(card);
+      if (forceNormal) {
+        return v.normalIcon || card.icon_url;
+      }
+      if (!isGenerated) {
+        return card.icon_url;
+      }
+      if (slotIdx === 0) {
+        return v.evoIcon || card.icon_url;
+      }
+      if (slotIdx === 1) {
+        if (v.evoIcon && v.heroIcon) {
+          return Math.random() < 0.5 ? v.evoIcon : v.heroIcon;
+        }
+        return v.evoIcon || v.heroIcon || card.icon_url;
+      }
+      if (slotIdx === 2) {
+        return v.heroIcon || card.icon_url;
+      }
+      return v.normalIcon || card.icon_url;
+    }
+
+    function slotLabel(idx) {
+      if (isDowngradedSlot(idx, slots)) return `Слот ${idx + 1} · Обычная`;
+      if (idx === 0) return "Слот 1 · Эволюция";
+      if (idx === 1) return "Слот 2 · Эво/Герой";
+      if (idx === 2) return "Слот 3 · Герой";
+      return `Слот ${idx + 1} · Обычная`;
+    }
+
+    function slotTagClass(idx) {
+      if (isDowngradedSlot(idx, slots)) return "slot-tag";
+      if (idx === 0) return "slot-tag evo";
+      if (idx === 2) return "slot-tag hero";
+      return "slot-tag";
+    }
+
+    function canPlaceManually(card, slotIdx, currentSlots, ignoreIdx = -1) {
+      const baseLower = String(card.base_name || card.name || "").toLowerCase();
+      const nameLower = String(card.name || "").toLowerCase();
+      for (let i = 0; i < currentSlots.length; i++) {
+        if (i === ignoreIdx) continue;
+        const c = currentSlots[i];
+        if (!c) continue;
+        const cBase = String(c.base_name || c.name || "").toLowerCase();
+        const cName = String(c.name || "").toLowerCase();
+        if (cBase === baseLower || cName === nameLower) return false;
+      }
+      if (isChampionCard(card)) {
+        for (let i = 0; i < currentSlots.length; i++) {
+          if (i === ignoreIdx) continue;
+          if (currentSlots[i] && isChampionCard(currentSlots[i])) {
+            return false;
+          }
+        }
+      }
+
+      if (isDowngradedSlot(slotIdx, currentSlots)) {
+        return isPlainNormalCard(card);
+      }
+
+      if (slotIdx === 0) {
+        if (isEvoQueenCard(card)) return true;
+        if (isHeroOrChampionCard(card)) return false;
+        return true;
+      }
+      if (slotIdx === 1) {
+        return true;
+      }
+      if (slotIdx === 2) {
+        if (isEvoQueenCard(card)) return true;
+        if (isEvoCard(card)) return false;
+        return true;
+      }
+      return isPlainNormalCard(card);
+    }
+
+    function updateStats() {
+      const filled = slots.filter(Boolean);
+      const sumElixir = filled.reduce((acc, c) => acc + Number(c.elixir_num || 0), 0);
+      const avgNum = filled.length ? sumElixir / filled.length : 0;
+      const spells = filled.filter(c => hasRole(c, "spell")).length;
+      const wincons = filled.filter(c => hasRole(c, "wincon")).length;
+      avgElixirVal.textContent = avgNum.toFixed(1);
+      avgElixirPill.className = "stat-pill win";
+      filledCountVal.textContent = `${filled.length} / 8`;
+      spellsCountVal.textContent = String(spells);
+      winconsCountVal.textContent = String(wincons);
+    }
+
+    function renderSlots() {
+      slotsGrid.innerHTML = "";
+      slots.forEach((card, idx) => {
+        const el = document.createElement("div");
+        const isSpecialSlot = idx < 3 && !isDowngradedSlot(idx, slots);
+        el.className = [
+          "slot-card",
+          card ? "" : "empty",
+          isSpecialSlot ? "special-slot" : ""
+        ].filter(Boolean).join(" ");
+        const tag = document.createElement("span");
+        tag.className = slotTagClass(idx);
+        tag.textContent = slotLabel(idx);
+        el.appendChild(tag);
+        if (card) {
+          const clr = document.createElement("button");
+          clr.type = "button";
+          clr.className = "slot-clear";
+          clr.textContent = "×";
+          clr.title = "Убрать карту";
+          clr.addEventListener("click", (e) => {
+            e.stopPropagation();
+            slots[idx] = null;
+            slotCustomIcons[idx] = null;
+            syncQueenDowngradeManual(slots);
+            statusMsg.textContent = "";
+            renderAll();
+          });
+          el.appendChild(clr);
+          const img = document.createElement("img");
+          img.className = "slot-icon";
+          img.src = slotCustomIcons[idx] || card.icon_url;
+          img.alt = card.name;
+          el.appendChild(img);
+          const info = document.createElement("div");
+          info.innerHTML = `<div class="slot-name">${card.name}</div><div class="slot-el">${card.elixir_str} эл.</div>`;
+          el.appendChild(info);
+        } else {
+          const plus = document.createElement("div");
+          plus.className = "slot-plus";
+          plus.textContent = "+";
+          el.appendChild(plus);
+          const hint = document.createElement("div");
+          hint.className = "slot-name";
+          hint.style.color = "var(--muted)";
+          hint.textContent = "Выбрать карту";
+          el.appendChild(hint);
+        }
+        el.addEventListener("click", () => openCardModal(idx));
+        slotsGrid.appendChild(el);
+      });
+      updateStats();
+    }
+
+    function renderTower() {
+      if (!selectedTower || !selectedTower.name) return;
+      towerIcon.src = selectedTower.icon_url;
+      towerIcon.alt = selectedTower.name;
+      towerName.textContent = selectedTower.name;
+    }
+
+    function renderAll() {
+      renderSlots();
+      renderTower();
+    }
+
+    function setActiveKindFilter(kind) {
+      activeKindFilter = kind;
+      modalFilters.querySelectorAll(".filter-chip").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.kind === kind);
+      });
+    }
+
+    function openModalGrid(items, isTowerMode, slotIdx = -1) {
+      const q = modalSearch.value.trim().toLowerCase();
+      modalFilters.style.display = isTowerMode ? "none" : "flex";
+      const filtered = items.filter(item => {
+        const matchesQuery = item.name.toLowerCase().includes(q);
+        if (!matchesQuery) return false;
+        if (isTowerMode || activeKindFilter === "all") return true;
+        return getCardKind(item) === activeKindFilter;
+      });
+      modalGrid.innerHTML = "";
+      filtered.forEach(item => {
+        const allowed = isTowerMode ? true : canPlaceManually(item, slotIdx, slots, slotIdx);
+        const cardEl = document.createElement("div");
+        cardEl.className = allowed ? "pick-card" : "pick-card disabled";
+        cardEl.innerHTML = `
+          <img src="${item.icon_url}" alt="${item.name}" />
+          <div class="pick-name">${item.name}</div>
+          ${!isTowerMode ? `<div class="pick-kind">${getCardKindLabel(item)}</div><div class="pick-el">${item.elixir_str} эл.</div>` : ""}
+        `;
+        if (allowed) {
+          cardEl.addEventListener("click", () => {
+            if (isTowerMode) {
+              selectedTower = item;
+            } else {
+              slots[slotIdx] = item;
+              slotCustomIcons[slotIdx] = item.icon_url;
+              syncQueenDowngradeManual(slots);
+            }
+            statusMsg.textContent = "";
+            closeModal();
+            renderAll();
+          });
+        }
+        modalGrid.appendChild(cardEl);
+      });
+    }
+
+    function openCardModal(slotIdx) {
+      activeTarget = { type: "card", slotIdx };
+      modalSearch.value = "";
+      setActiveKindFilter("all");
+      openModalGrid(DECK_CARDS, false, slotIdx);
+      pickerModal.classList.add("open");
+      modalSearch.focus();
+    }
+
+    function openTowerModal() {
+      activeTarget = { type: "tower" };
+      modalSearch.value = "";
+      openModalGrid(TOWER_CARDS, true);
+      pickerModal.classList.add("open");
+      modalSearch.focus();
+    }
+
+    function closeModal() {
+      pickerModal.classList.remove("open");
+      activeTarget = null;
+    }
+
+    modalFilters.addEventListener("click", (e) => {
+      const chip = e.target.closest(".filter-chip");
+      if (!chip || !activeTarget || activeTarget.type !== "card") return;
+      setActiveKindFilter(chip.dataset.kind);
+      openModalGrid(DECK_CARDS, false, activeTarget.slotIdx);
+    });
+
+    modalSearch.addEventListener("input", () => {
+      if (!activeTarget) return;
+      if (activeTarget.type === "tower") {
+        openModalGrid(TOWER_CARDS, true);
+      } else {
+        openModalGrid(DECK_CARDS, false, activeTarget.slotIdx);
+      }
+    });
+
+    modalClose.addEventListener("click", closeModal);
+    pickerModal.addEventListener("click", (e) => {
+      if (e.target === pickerModal) closeModal();
+    });
+    towerBox.addEventListener("click", openTowerModal);
+    maxAvgElixirSelect.addEventListener("change", updateStats);
+
+    function shuffle(arr) {
+      const copy = arr.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function pickBestCard(pool, maxAllowedCardCost) {
+      if (!pool.length) return null;
+      if (maxAllowedCardCost !== null) {
+        const withinBudget = pool.filter(c => Number(c.elixir_num || 0) <= maxAllowedCardCost);
+        if (withinBudget.length) {
+          return withinBudget[0];
+        }
+        const sortedCheap = pool.slice().sort((a, b) => Number(a.elixir_num || 0) - Number(b.elixir_num || 0));
+        return sortedCheap[0];
+      }
+      return pool[0];
+    }
+
+    function generateDeck() {
+      const draft = slots.slice();
+      const draftIcons = slotCustomIcons.slice();
+      const emptyIndices = [];
+      for (let i = 0; i < draft.length; i++) {
+        if (!draft[i]) emptyIndices.push(i);
+      }
+      if (!emptyIndices.length) {
+        statusMsg.textContent = "Все 8 ячеек уже заняты — очисти нужные слоты, чтобы догенерировать.";
+        return;
+      }
+      const maxAvg = maxAvgElixirSelect.value ? parseFloat(maxAvgElixirSelect.value) : null;
+      const maxTotalElixir = maxAvg !== null ? maxAvg * 8 + 0.01 : null;
+      let currentTotalElixir = draft.reduce((acc, c) => acc + (c ? Number(c.elixir_num || 0) : 0), 0);
+      let spellCount = draft.filter(c => c && hasRole(c, "spell")).length;
+      let winconCount = draft.filter(c => c && hasRole(c, "wincon")).length;
+      let championCount = draft.filter(c => c && isChampionCard(c)).length;
+      const usedBases = new Set(
+        draft.filter(Boolean).map(c => String(c.base_name || c.name || "").toLowerCase())
+      );
+      const usedNames = new Set(
+        draft.filter(Boolean).map(c => String(c.name || "").toLowerCase())
+      );
+
+      const picked = [];
+      for (let step = 0; step < emptyIndices.length; step++) {
+        const remainingAfter = emptyIndices.length - step - 1;
+        let candidates = shuffle(DECK_CARDS).filter(c => {
+          const b = String(c.base_name || c.name || "").toLowerCase();
+          const n = String(c.name || "").toLowerCase();
+          if (usedBases.has(b) || usedNames.has(n)) return false;
+          if (isChampionCard(c) && championCount >= 1) return false;
+          return true;
+        });
+        if (!candidates.length) break;
+        if (spellCount >= 2) {
+          const nonSpells = candidates.filter(c => !hasRole(c, "spell"));
+          if (nonSpells.length) candidates = nonSpells;
+        }
+        if (winconCount < 1) {
+          const winPool = candidates.filter(c => hasRole(c, "wincon"));
+          if (winPool.length) candidates = winPool;
+        }
+        const maxAllowedCardCost = maxTotalElixir !== null
+          ? maxTotalElixir - currentTotalElixir - remainingAfter * 1.0
+          : null;
+        const chosen = pickBestCard(candidates, maxAllowedCardCost);
+        if (!chosen) break;
+        picked.push(chosen);
+        usedBases.add(String(chosen.base_name || chosen.name || "").toLowerCase());
+        usedNames.add(String(chosen.name || "").toLowerCase());
+        currentTotalElixir += Number(chosen.elixir_num || 0);
+        if (hasRole(chosen, "spell")) spellCount++;
+        if (hasRole(chosen, "wincon")) winconCount++;
+        if (isChampionCard(chosen)) championCount++;
+      }
+
+      const queens = picked.filter(c => isEvoQueenCard(c));
+      const evos = shuffle(picked.filter(c => isEvoCard(c) && !isEvoQueenCard(c)));
+      const heroes = shuffle(picked.filter(c => isHeroOrChampionCard(c) && !isEvoQueenCard(c)));
+      const others = shuffle(picked.filter(c => !queens.includes(c) && !evos.includes(c) && !heroes.includes(c)));
+
+      const hasQueenNow = draft.some(c => c && isEvoQueenCard(c)) || queens.length > 0;
+      const otherSpecialCountNow =
+        draft.filter(c => c && !isEvoQueenCard(c) && isSpecialCard(c)).length +
+        evos.length +
+        heroes.length;
+
+      let downgradedSlot = null;
+      if (hasQueenNow && otherSpecialCountNow >= 1) {
+        const freeSpecial = [0, 1, 2].filter(i => !draft[i]);
+        if (freeSpecial.length) {
+          downgradedSlot = freeSpecial.includes(2) ? 2 : freeSpecial[0];
+        }
+      }
+
+      const placeCard = (card, targetSlot, isNormalSlotContext = false) => {
+        draft[targetSlot] = card;
+        draftIcons[targetSlot] = resolveSpecialIcon(card, targetSlot, true, isNormalSlotContext);
+      };
+
+      for (const qCard of queens) {
+        const freeSpecial = [0, 1, 2].filter(s => !draft[s] && s !== downgradedSlot);
+        if (freeSpecial.length) {
+          placeCard(qCard, freeSpecial[0], false);
+        } else {
+          others.push(qCard);
+        }
+      }
+
+      for (const eCard of evos) {
+        const freeEvoSlots = [0, 1].filter(s => !draft[s] && s !== downgradedSlot);
+        if (freeEvoSlots.length) {
+          placeCard(eCard, freeEvoSlots[0], false);
+        } else {
+          others.push(eCard);
+        }
+      }
+
+      for (const hCard of heroes) {
+        const freeHeroSlots = [2, 1].filter(s => !draft[s] && s !== downgradedSlot);
+        if (freeHeroSlots.length) {
+          placeCard(hCard, freeHeroSlots[0], false);
+        } else {
+          others.push(hCard);
+        }
+      }
+
+      const prioritySlots = [];
+      if (downgradedSlot !== null && !draft[downgradedSlot]) {
+        prioritySlots.push(downgradedSlot);
+      }
+      const remainingEmptySlots = prioritySlots.concat(
+        shuffle([0, 1, 2, 3, 4, 5, 6, 7].filter(s => !draft[s] && !prioritySlots.includes(s)))
+      );
+
+      for (const oCard of others) {
+        const slotIdx = remainingEmptySlots.find(s => !draft[s]);
+        if (slotIdx !== undefined) {
+          const isNormalSlotContext = slotIdx >= 3 || slotIdx === downgradedSlot;
+          placeCard(oCard, slotIdx, isNormalSlotContext);
+        }
+      }
+
+      for (let i = 0; i < 8; i++) {
+        slots[i] = draft[i];
+        slotCustomIcons[i] = draft[i] ? (draftIcons[i] || draft[i].icon_url) : null;
+      }
+
+      syncQueenDowngradeManual(slots);
+
+      const warnings = [];
+      if (winconCount < 1) {
+        warnings.push("не нашлось доступного винкона под текущие ограничения");
+      }
+      statusMsg.textContent = warnings.length
+        ? `Колода сгенерирована, но ${warnings.join("; ")}.`
+        : "";
+      renderAll();
+    }
+    generateBtn.addEventListener("click", generateDeck);
+    clearBtn.addEventListener("click", () => {
+      for (let i = 0; i < 8; i++) {
+        slots[i] = null;
+        slotCustomIcons[i] = null;
+      }
+      queenPlacedAtFilledCount = null;
+      downgradedSpecialSlot = null;
+      statusMsg.textContent = "";
+      renderAll();
+    });
+    renderAll();
+  </script>
+</body>
+</html>
