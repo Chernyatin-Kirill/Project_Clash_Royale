@@ -6,15 +6,14 @@
   <title>Каталог колод — Clash Royale</title>
   <style>
     :root {
-      #Дизайн иишный цвета и стиль
-      --bg: #1c1229;
-      --panel: #251838;
-      --panel-2: #2e1e45;
-      --card-bg: #140c20;
-      --gold: #d4af37;
-      --gold-bright: #fbbf24;
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --panel-2: #263549;
+      --card-bg: #162032;
+      --border: #334155;
       --text: #f8fafc;
-      --muted: #ddd3ee;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
       --accent-2: #22c55e;
     }
 
@@ -23,7 +22,7 @@
     body {
       margin: 0;
       font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: radial-gradient(circle at top, #2a1942 0%, var(--bg) 65%);
+      background: var(--bg);
       color: var(--text);
       min-height: 100vh;
       padding: 24px;
@@ -48,26 +47,26 @@
       background: var(--panel);
       color: var(--text);
       text-decoration: none;
-      border: 1px solid rgba(212, 175, 55, 0.45);
+      border: 1px solid var(--border);
       font-weight: 600;
       transition: 0.15s ease;
     }
 
     .nav-btn:hover {
-      border-color: var(--gold-bright);
+      border-color: var(--accent);
       background: var(--panel-2);
     }
 
     .nav-btn.active {
-      background: linear-gradient(135deg, #d4af37, #f59e0b);
-      color: #160c24;
-      border-color: var(--gold-bright);
+      background: var(--accent);
+      color: #06121e;
+      border-color: var(--accent);
       font-weight: 700;
     }
 
     .filters-panel {
       background: var(--panel);
-      border: 1px solid rgba(212, 175, 55, 0.4);
+      border: 1px solid var(--border);
       border-radius: 12px;
       padding: 16px;
       margin-bottom: 18px;
@@ -75,7 +74,6 @@
       gap: 12px;
       flex-wrap: wrap;
       align-items: flex-start;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
     }
 
     .search-box {
@@ -88,7 +86,7 @@
       width: 100%;
       background: var(--card-bg);
       color: var(--text);
-      border: 1px solid rgba(212, 175, 55, 0.5);
+      border: 1px solid var(--border);
       border-radius: 8px;
       padding: 11px 14px;
       font-size: 14px;
@@ -96,7 +94,7 @@
 
     .search-box input[type="text"]:focus {
       outline: none;
-      border-color: var(--gold-bright);
+      border-color: var(--accent);
     }
 
     .suggestions-dropdown {
@@ -108,10 +106,9 @@
       max-height: 280px;
       overflow-y: auto;
       background: var(--card-bg);
-      border: 1.5px solid var(--gold);
+      border: 1px solid var(--accent);
       border-radius: 10px;
       z-index: 30;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
     }
 
     .suggestions-dropdown.open {
@@ -125,7 +122,7 @@
       gap: 10px;
       padding: 8px 12px;
       cursor: pointer;
-      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+      border-bottom: 1px solid rgba(51, 65, 85, 0.7);
       font-size: 14px;
       color: var(--text);
     }
@@ -135,7 +132,7 @@
     }
 
     .suggestion-item:hover {
-      background: rgba(251, 191, 36, 0.14);
+      background: rgba(56, 189, 248, 0.14);
     }
 
     .suggestion-left {
@@ -159,7 +156,7 @@
     }
 
     .suggestion-el {
-      color: var(--gold-bright);
+      color: var(--accent);
       font-size: 12px;
       font-weight: 700;
       flex-shrink: 0;
@@ -168,7 +165,7 @@
     .filters-panel select {
       background: var(--card-bg);
       color: var(--text);
-      border: 1px solid rgba(212, 175, 55, 0.5);
+      border: 1px solid var(--border);
       border-radius: 8px;
       padding: 11px 12px;
       font-size: 14px;
@@ -176,13 +173,13 @@
 
     .filters-panel select:focus {
       outline: none;
-      border-color: var(--gold-bright);
+      border-color: var(--accent);
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, #d4af37, #f59e0b);
-      color: #160c24;
-      border: 1px solid var(--gold-bright);
+      background: var(--accent);
+      color: #06121e;
+      border: 1px solid var(--accent);
       border-radius: 8px;
       padding: 11px 18px;
       font-weight: 700;
@@ -199,7 +196,7 @@
       text-decoration: none;
       padding: 11px 14px;
       border-radius: 8px;
-      border: 1px solid rgba(212, 175, 55, 0.45);
+      border: 1px solid var(--border);
       font-size: 14px;
       display: inline-flex;
       align-items: center;
@@ -209,8 +206,8 @@
 
     .btn-secondary:hover,
     .btn-secondary.active {
-      border-color: var(--gold-bright);
-      color: var(--gold-bright);
+      border-color: var(--accent);
+      color: var(--accent);
     }
 
     .btn-reset {
@@ -219,14 +216,14 @@
       text-decoration: none;
       padding: 11px 14px;
       border-radius: 8px;
-      border: 1px solid rgba(212, 175, 55, 0.35);
+      border: 1px solid var(--border);
       font-size: 14px;
       display: inline-flex;
       align-items: center;
     }
 
     .btn-reset:hover {
-      border-color: var(--gold-bright);
+      border-color: var(--accent);
       color: var(--text);
     }
 
@@ -246,8 +243,8 @@
     }
 
     .empty-state {
-      background: var(--card-bg);
-      border: 1.5px dashed rgba(212, 175, 55, 0.55);
+      background: var(--panel);
+      border: 1px dashed var(--border);
       border-radius: 12px;
       padding: 32px 20px;
       text-align: center;
@@ -256,7 +253,7 @@
     }
 
     .empty-state code {
-      color: var(--gold-bright);
+      color: var(--accent);
     }
 
     .decks-grid {
@@ -266,20 +263,18 @@
     }
 
     .deck-card {
-      background: var(--card-bg);
-      border: 1.5px solid var(--gold);
+      background: var(--panel);
+      border: 1px solid var(--border);
       border-radius: 14px;
       padding: 18px;
       display: flex;
       flex-direction: column;
       gap: 14px;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35), inset 0 0 0 1px rgba(251, 191, 36, 0.12);
       transition: 0.15s ease;
     }
 
     .deck-card:hover {
-      border-color: var(--gold-bright);
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45), 0 0 14px rgba(251, 191, 36, 0.22);
+      border-color: var(--accent);
     }
 
     .deck-header {
@@ -308,9 +303,9 @@
     }
 
     .badge {
-      background: var(--panel);
-      border: 1px solid rgba(212, 175, 55, 0.55);
-      color: var(--gold-bright);
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      color: var(--text);
       font-weight: 700;
       padding: 6px 10px;
       border-radius: 8px;
@@ -318,9 +313,9 @@
     }
 
     .badge.win {
-      background: rgba(34, 197, 94, 0.16);
-      color: #86efac;
-      border-color: rgba(34, 197, 94, 0.45);
+      background: rgba(34, 197, 94, 0.14);
+      color: var(--accent-2);
+      border-color: rgba(34, 197, 94, 0.35);
       font-weight: 700;
     }
 
@@ -341,8 +336,8 @@
       height: 34px;
       object-fit: contain;
       border-radius: 7px;
-      background: var(--panel);
-      border: 1px solid rgba(212, 175, 55, 0.4);
+      background: var(--card-bg);
+      border: 1px solid var(--border);
       padding: 2px;
       flex-shrink: 0;
     }
@@ -354,8 +349,8 @@
     }
 
     .mini-card {
-      background: var(--panel);
-      border: 1px solid rgba(212, 175, 55, 0.65);
+      background: var(--card-bg);
+      border: 1px solid var(--border);
       border-radius: 10px;
       padding: 8px 6px;
       text-align: center;
@@ -379,7 +374,7 @@
 
     .mini-card .c-el {
       font-size: 11px;
-      color: var(--gold-bright);
+      color: var(--accent);
       font-weight: 700;
       margin-top: 3px;
     }
